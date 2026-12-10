@@ -1,0 +1,32 @@
+{
+  "id": "e02-mars-sunset",
+  "series": "Why does it happen?",
+  "yt": {
+    "title": "Why Are Sunsets on Mars Blue?",
+    "short_title": "Mars has BLUE sunsets. Here's why #space",
+    "description": "On Earth the sky is blue and sunsets are red. On Mars it's the other way around: an orange sky by day and blue sunsets in the evening. The reason is red dust - and the way it scatters sunlight.\n\nSources: NASA - Curiosity and Spirit rover sunset images; NASA Space Place - What color is a Martian sunset?\n\nSubscribe and join the loop: every answer starts a new question.",
+    "tags": ["mars sunset", "blue sunset", "mars", "space", "science explained", "nasa", "the why loop"]
+  },
+  "thumb": { "series": "Why does it happen?", "headline": "Why are sunsets on Mars *blue*?", "big": "?" },
+  "long": [
+    { "type": "hook", "headline": "Why are sunsets on Mars *blue*?", "kicker": "Why does it happen?", "narration": "On Earth, the sky is blue and sunsets are red. On Mars, it's the exact opposite. The daytime sky looks orange, and when the Sun goes down, it glows blue. Rovers have photographed it. So what's going on?" },
+    { "type": "statement", "kicker": "Quick recap", "headline": "On Earth, tiny *air molecules* scatter blue", "narration": "Quick recap from our last video. On Earth, air molecules are much smaller than the waves of light. They scatter short blue waves far more than long red ones, so blue light fills the sky." },
+    { "type": "stat", "kicker": "Mars' atmosphere", "value": 1, "prefix": "<", "suffix": "%", "label": "of Earth's air pressure", "narration": "Mars is different. Its atmosphere is incredibly thin, less than one percent of the pressure we have on Earth. There simply aren't enough air molecules to paint the sky blue." },
+    { "type": "statement", "kicker": "What fills the sky", "headline": "Mars' sky is full of *red dust*", "narration": "What Mars does have is dust. Lots of it. Fine reddish dust is lifted by winds and dust storms, and much of it stays floating in the atmosphere almost all the time." },
+    { "type": "statement", "kicker": "Why it's red", "headline": "The dust is rich in *iron oxide*", "narration": "That dust is red because it's rich in iron oxide, basically rust. The same chemistry that turns an old bike red has coloured the surface of an entire planet." },
+    { "type": "compare", "headline": "Different particles, different *scattering*", "left": { "title": "Earth", "text": "Molecules much *smaller* than light waves" }, "right": { "title": "Mars", "text": "Dust grains about *the same size* as light waves" }, "narration": "Here's the key difference. Air molecules on Earth are far smaller than light waves. Martian dust grains are much bigger, about the same size as the waves of visible light. And particles that size scatter light in a very different way." },
+    { "type": "list", "headline": "What Martian dust does to sunlight", "items": ["It *absorbs* a lot of blue light", "It scatters reds and oranges *all over* the sky", "It pushes blue light *forward*, along the Sun's path"], "narration": "Martian dust does three things. It absorbs much of the blue light. It scatters reds and oranges in every direction. And the blue light that survives is scattered mostly forward, in the same direction the sunlight was already going." },
+    { "type": "statement", "kicker": "Daytime on Mars", "headline": "So the day sky looks *butterscotch*", "narration": "During the day, all that red and orange light scattered around the sky gives Mars its famous colour. Scientists often call it butterscotch, a dusty yellowish orange." },
+    { "type": "steps", "headline": "At sunset on Mars", "steps": ["The Sun sinks low", "Light crosses more dust", "Blue is pushed forward, towards you"], "narration": "Now watch what happens at sunset. The Sun sinks low, and its light crosses a long path through the dust. The blue light keeps getting pushed forward, along the line between the Sun and your eyes." },
+    { "type": "statement", "kicker": "The result", "headline": "A *blue glow* around the setting Sun", "narration": "So if you stood on Mars and looked at the setting Sun, you'd see a cold blue glow right around it, fading into the dusty orange sky. It's the opposite of what we see at home." },
+    { "type": "stat", "kicker": "Seen by robots", "value": 2005, "grouping": false, "label": "first famous blue sunset, photographed by *Spirit*", "narration": "We know this because we've seen it. NASA's Spirit rover captured a famous blue sunset in two thousand and five, and Curiosity has photographed more since." },
+    { "type": "statement", "kicker": "Why it matters", "headline": "Same light. Different *planet*.", "narration": "It's the same sunlight on both worlds. The only real difference is what it hits on the way. Small molecules on Earth, red dust grains on Mars. That's enough to flip the colours of the sky." },
+    { "type": "outro", "kicker": "Next in the loop", "headline": "Why is the ocean *salty*?", "narration": "Speaking of Earth, here's our next question. Rain is fresh water, and rivers are fresh water. So why is the ocean salty? Subscribe and join the loop." }
+  ],
+  "short": [
+    { "type": "hook", "headline": "Mars has *blue* sunsets", "kicker": "And an orange sky", "narration": "On Mars, the sky is orange during the day, and sunsets are blue. Here's why." },
+    { "type": "statement", "kicker": "The secret", "headline": "Mars' sky is full of *red dust*", "narration": "Mars has almost no air, but its sky is full of fine red dust, rich in iron oxide." },
+    { "type": "list", "headline": "The dust", "items": ["Scatters *orange* everywhere", "Pushes *blue* forward"], "narration": "The dust scatters orange light all over the sky, but pushes blue light forward, along the Sun's path." },
+    { "type": "outro", "kicker": "Full video on the channel", "headline": "A *blue glow* around the Sun", "narration": "So at sunset, you see a blue glow right around the Sun. NASA rovers have photographed it." }
+  ]
+}

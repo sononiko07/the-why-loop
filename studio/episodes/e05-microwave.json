@@ -1,0 +1,33 @@
+{
+  "id": "e05-microwave",
+  "series": "How does it work?",
+  "yt": {
+    "title": "How Does a Microwave Actually Heat Food?",
+    "short_title": "Your microwave is spinning water 2.45 billion times a second #science",
+    "description": "A microwave oven doesn't heat food from the inside out - and it doesn't heat the air. It shakes water molecules billions of times per second. Here's how it works, why frozen food heats unevenly, and why metal sparks.\n\nSources: U.S. FDA - Microwave oven radiation; Encyclopaedia Britannica - Microwave oven; Smithsonian - Percy Spencer and the invention of the microwave oven.\n\nSubscribe and join the loop: every answer starts a new question.",
+    "tags": ["how does a microwave work", "microwave oven", "physics", "kitchen science", "science explained", "the why loop"]
+  },
+  "thumb": { "series": "How does it work?", "headline": "How does a microwave *heat* food?", "big": "?" },
+  "long": [
+    { "type": "hook", "headline": "How does a microwave *heat* food?", "kicker": "How does it work?", "narration": "You put cold soup in a box, press a button, and two minutes later it's steaming. No flame, no hot plate, and the box itself barely gets warm. So how does a microwave actually heat food?" },
+    { "type": "statement", "kicker": "The source", "headline": "Inside is a *magnetron*", "narration": "Hidden inside every microwave oven is a device called a magnetron. It turns electricity into microwaves, a type of radio wave, and fires them into the metal cooking box." },
+    { "type": "stat", "kicker": "The frequency", "value": 2.45, "decimals": 2, "suffix": " GHz", "label": "the field flips *2.45 billion* times a second", "narration": "Most home microwaves work at two point four five gigahertz. That means the electric field inside the oven flips direction about two point four five billion times every second." },
+    { "type": "statement", "kicker": "The target", "headline": "Water molecules are *tiny magnets*", "narration": "Now remember the water molecule from our last video, with one slightly negative end and one slightly positive end. That makes it act like a tiny electric magnet that wants to line up with an electric field." },
+    { "type": "steps", "headline": "What happens to the water", "steps": ["The field flips", "Molecules twist to follow it", "They bump into neighbours", "Movement becomes heat"], "narration": "So every time the field flips, water molecules twist to follow it. Billions of times per second. As they twist, they jostle and bump into the molecules around them, and all that extra motion is what we feel as heat." },
+    { "type": "statement", "kicker": "Myth", "headline": "It does *not* cook from the inside out", "narration": "A common myth is that microwaves cook food from the inside out. They don't. The waves get absorbed in the outer layers first, usually the first centimetre or two. The heat then spreads inwards by conduction, just like in a normal oven." },
+    { "type": "compare", "headline": "Why the plate stays cooler", "left": { "title": "Food", "text": "Full of *water*. Absorbs the waves." }, "right": { "title": "Glass and air", "text": "Little water. Waves mostly *pass through*." }, "narration": "That's also why the air inside stays cool and the plate is often just warm. Glass, ceramic and air contain little water, so the microwaves mostly pass through them. The plate gets hot mainly from the food sitting on it." },
+    { "type": "statement", "kicker": "Frozen food", "headline": "Ice heats *badly*", "narration": "Ever noticed frozen food comes out burning hot in one spot and icy in another? In ice, water molecules are locked in place and can barely twist. So ice absorbs microwaves poorly, while any melted patches heat up fast." },
+    { "type": "statement", "kicker": "The turntable", "headline": "Hot spots and *cold spots*", "narration": "Inside the box, the waves bounce off the metal walls and overlap, creating hot spots and cold spots. The turntable keeps your food moving through them, so it heats more evenly." },
+    { "type": "list", "headline": "Why metal can *spark*", "items": ["Metal *reflects* microwaves", "Sharp edges *concentrate* the field", "The air breaks down into a *spark*"], "narration": "And metal? Smooth metal mostly reflects microwaves. But thin, sharp edges, like a fork's prongs or foil, concentrate the electric field so strongly that the air around them breaks down into sparks." },
+    { "type": "statement", "kicker": "The door", "headline": "A metal mesh keeps waves *in*", "narration": "So how do the waves stay inside? The walls are metal, and the window has a metal mesh. Its holes are much smaller than the twelve centimetre microwaves, so the waves can't get through, but visible light can." },
+    { "type": "stat", "kicker": "A happy accident", "value": 1945, "grouping": false, "label": "the year a *melted snack bar* started it all", "narration": "The microwave oven was discovered by accident. Around nineteen forty-five, engineer Percy Spencer was working on radar equipment when he noticed a snack bar in his pocket had melted. Within a couple of years, the first microwave ovens went on sale." },
+    { "type": "statement", "kicker": "In one sentence", "headline": "It makes water molecules *dance*", "narration": "So, in one sentence: a microwave fills a metal box with radio waves that make water molecules twist back and forth billions of times a second, and that motion becomes heat." },
+    { "type": "outro", "kicker": "Next in the loop", "headline": "How does *GPS* know where you are?", "narration": "Microwaves also carry signals from satellites twenty thousand kilometres above you, straight to your phone. So how does GPS know exactly where you are? That's our next question. Subscribe and join the loop." }
+  ],
+  "short": [
+    { "type": "hook", "headline": "Your microwave makes water *dance*", "kicker": "2.45 billion times a second", "narration": "Your microwave shakes water molecules about two point four five billion times every second. Here's how." },
+    { "type": "steps", "headline": "How it heats", "steps": ["The field flips", "Water molecules twist", "Motion becomes heat"], "narration": "The electric field flips back and forth, water molecules twist to follow it, and that motion turns into heat." },
+    { "type": "statement", "kicker": "Myth", "headline": "Not from the *inside out*", "narration": "And no, it doesn't cook from the inside out. The outer layers heat first, then the heat spreads inwards." },
+    { "type": "outro", "kicker": "Full video on the channel", "headline": "And why does metal *spark*?", "narration": "So why does a fork spark in the microwave? The answer is in the full video." }
+  ]
+}

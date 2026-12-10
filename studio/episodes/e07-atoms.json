@@ -1,0 +1,145 @@
+{
+ "id": "e07-atoms",
+ "series": "Crazy numbers",
+ "yt": {
+  "title": "How Many Atoms Are in Your Body? (The Number Is Absurd)",
+  "short_title": "You are made of 7 octillion atoms #science",
+  "description": "Your body contains roughly 7 octillion atoms - a 7 followed by 27 zeros. What are they, where did they come from, and how long would it take to count them? (Spoiler: much longer than the universe has existed.)\n\nSources: Encyclopaedia Britannica - Chemical composition of the human body; Jefferson Lab - How many atoms are in the human body?; NASA - The Big Bang and stellar nucleosynthesis.\n\nSubscribe and join the loop: every answer starts a new question.",
+  "tags": [
+   "atoms in the human body",
+   "atoms",
+   "big numbers",
+   "chemistry",
+   "stardust",
+   "science explained",
+   "the why loop"
+  ]
+ },
+ "thumb": {
+  "series": "Crazy numbers",
+  "headline": "How many *atoms* are in you?",
+  "big": "?"
+ },
+ "long": [
+  {
+   "type": "hook",
+   "headline": "How many *atoms* are in your body?",
+   "kicker": "Crazy numbers",
+   "narration": "Everything you are, your bones, your blood, your brain, is built from atoms. So how many atoms does it take to make one human being? The number is absurd."
+  },
+  {
+   "type": "statement",
+   "kicker": "The answer",
+   "headline": "About *7 octillion* atoms",
+   "narration": "For an average adult weighing about seventy kilograms, the estimate is around seven octillion atoms. That's a seven followed by twenty-seven zeros."
+  },
+  {
+   "type": "statement",
+   "kicker": "Written out",
+   "headline": "*7,000,000,000,000, 000,000,000,000,000*",
+   "narration": "Written out, it looks like this. Seven thousand billion billion billion. Our brains simply aren't built to picture a number this big, so let's try a few comparisons."
+  },
+  {
+   "type": "statement",
+   "kicker": "Count them",
+   "headline": "One atom *per second*, non-stop",
+   "narration": "Imagine counting your atoms, one per second, without ever stopping to eat or sleep. How long would it take?"
+  },
+  {
+   "type": "statement",
+   "kicker": "The result",
+   "headline": "*16 billion* times the age of the universe",
+   "narration": "About two hundred billion billion years. That's roughly sixteen billion times longer than the universe has existed. You could not count yourself in the lifetime of the cosmos. Not even close."
+  },
+  {
+   "type": "list",
+   "headline": "What are those atoms?",
+   "items": [
+    "*Hydrogen*: about 6 in every 10 atoms",
+    "*Oxygen*: about 1 in 4",
+    "*Carbon*: about 1 in 8"
+   ],
+   "narration": "So what are you made of? By count, mostly hydrogen. About six out of every ten atoms in your body are hydrogen. Then oxygen, about one in four, and carbon, about one in eight. Everything else, nitrogen, calcium, iron and the rest, shares what's left."
+  },
+  {
+   "type": "compare",
+   "headline": "Counting vs weighing",
+   "left": {
+    "title": "By number",
+    "text": "*Hydrogen* wins. It's tiny but everywhere."
+   },
+   "right": {
+    "title": "By weight",
+    "text": "*Oxygen* wins. About 65% of your mass."
+   },
+   "narration": "But by weight, the winner changes. Hydrogen atoms are the lightest of all, so oxygen makes up most of your mass, about sixty-five percent. Most of it is locked inside water."
+  },
+  {
+   "type": "statement",
+   "kicker": "Mostly empty",
+   "headline": "Atoms are almost *entirely empty space*",
+   "narration": "Here's a stranger fact. Each atom is almost entirely empty. If an atom were the size of a stadium, its nucleus would be about the size of a pea in the middle. The rest is a cloud of electrons and a lot of nothing."
+  },
+  {
+   "type": "steps",
+   "headline": "Where your atoms came from",
+   "steps": [
+    "Big Bang: hydrogen",
+    "Stars: carbon and oxygen",
+    "Exploding stars: scattered them",
+    "Earth: you"
+   ],
+   "narration": "And where did they all come from? Your hydrogen formed shortly after the Big Bang, about thirteen point eight billion years ago. Carbon, oxygen and heavier atoms were forged inside stars, then scattered across space when those stars died. Eventually some of them ended up here, as you."
+  },
+  {
+   "type": "statement",
+   "kicker": "Literally",
+   "headline": "You are made of *stardust*",
+   "narration": "So when people say you're made of stardust, it's not poetry. It's chemistry. Most of the atoms in your body that are heavier than hydrogen were made inside stars."
+  },
+  {
+   "type": "statement",
+   "kicker": "Always changing",
+   "headline": "You're constantly *swapping* atoms",
+   "narration": "And they don't stay put. Every breath, every meal and every glass of water swaps atoms in and out of your body. Over the years, a large share of the atoms in you gets replaced."
+  },
+  {
+   "type": "statement",
+   "kicker": "In one sentence",
+   "headline": "You're about *7 octillion* atoms of old starlight",
+   "narration": "So, in one sentence: your body holds about seven octillion atoms, mostly hydrogen from the Big Bang and heavier atoms forged in ancient stars."
+  },
+  {
+   "type": "outro",
+   "kicker": "Next in the loop",
+   "headline": "Why do cats land on their *feet*?",
+   "narration": "Next week, a question from the animal world. Drop a cat upside down, and it almost always lands on its feet. How does it twist in mid-air? Subscribe and join the loop."
+  }
+ ],
+ "short": [
+  {
+   "type": "hook",
+   "headline": "You are *7 octillion* atoms",
+   "kicker": "A 7 with 27 zeros",
+   "narration": "Your body is made of about seven octillion atoms. That's a seven followed by twenty-seven zeros."
+  },
+  {
+   "type": "statement",
+   "kicker": "Count one per second",
+   "headline": "*16 billion* times the age of the universe",
+   "narration": "Counting them one per second would take about sixteen billion times the age of the universe."
+  },
+  {
+   "type": "statement",
+   "kicker": "What they are",
+   "headline": "6 in 10 are *hydrogen*",
+   "narration": "About six out of every ten of your atoms are hydrogen, made shortly after the Big Bang."
+  },
+  {
+   "type": "outro",
+   "kicker": "Full video on the channel",
+   "headline": "The rest came from *stars*",
+   "narration": "And most of the heavier ones were forged inside ancient stars. You're literally stardust."
+  }
+ ]
+}

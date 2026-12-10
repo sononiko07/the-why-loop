@@ -1,0 +1,36 @@
+{
+  "id": "e01-sky-blue",
+  "series": "Why does it happen?",
+  "yt": {
+    "title": "Why Is the Sky Blue? (It's Not the Ocean)",
+    "short_title": "The sky isn't blue for the reason you think #science",
+    "description": "Why is the sky blue and not violet? Why do sunsets turn red? The answer starts 150 million kilometres away, with sunlight crashing into tiny molecules of air.\n\nSources: NASA Space Place - Why is the sky blue?; Encyclopaedia Britannica - Rayleigh scattering.\n\nSubscribe and join the loop: every answer starts a new question.",
+    "tags": ["why is the sky blue", "rayleigh scattering", "science explained", "physics", "light", "sunset", "the why loop"]
+  },
+  "thumb": { "series": "Why does it happen?", "headline": "Why is the sky *blue*?", "big": "?" },
+  "long": [
+    { "type": "hook", "headline": "Why is the sky *blue*?", "kicker": "Why does it happen?", "narration": "Why is the sky blue? Most people say it reflects the ocean. It doesn't. The sky is blue even over the middle of a desert. The real answer starts about one hundred and fifty million kilometres away." },
+    { "type": "statement", "kicker": "The myth", "headline": "The sky does *not* reflect the ocean", "narration": "Let's get the myth out of the way. If the sky were a mirror of the sea, it would look brown over deserts and green over forests. It doesn't. The colour comes from the air itself." },
+    { "type": "stat", "kicker": "Sunlight's trip", "value": 8, "suffix": " min", "label": "for sunlight to reach *Earth*", "narration": "Every ray of sunlight that hits your eyes left the Sun about eight minutes ago. For most of that trip it crossed empty space, where nothing gets in its way." },
+    { "type": "statement", "kicker": "Hidden inside white light", "headline": "Sunlight is *every colour* at once", "narration": "Sunlight looks white, but it's really a mix of every colour of the rainbow travelling together. You can see this when light passes through a prism, or when raindrops split it into a rainbow." },
+    { "type": "compare", "headline": "Colours are *waves* of different sizes", "left": { "title": "Red light", "text": "Long waves, about *700* nanometres" }, "right": { "title": "Blue light", "text": "Short waves, about *450* nanometres" }, "narration": "Each colour is a wave with a different size. Red light has long waves, around seven hundred nanometres. Blue light has short waves, around four hundred and fifty. That difference in size is the whole secret." },
+    { "type": "statement", "kicker": "Then it hits the air", "headline": "Air is made of *tiny* molecules", "narration": "When sunlight reaches Earth, it smashes into our atmosphere. Air is mostly nitrogen and oxygen molecules, and they are far smaller than the waves of light passing through them." },
+    { "type": "steps", "headline": "What happens to the light", "steps": ["Light hits a molecule", "The molecule wobbles", "Light is sent off in a new direction"], "narration": "When a light wave hits one of these molecules, it makes the molecule's electrons wobble. The wobbling molecule then sends the light back out in a new, random direction. Scientists call this scattering." },
+    { "type": "statement", "kicker": "Rayleigh scattering", "headline": "Short waves scatter *much* more", "narration": "Here's the key. Tiny molecules scatter short waves far more strongly than long ones. This effect is called Rayleigh scattering, after the British physicist Lord Rayleigh, who worked it out in the eighteen-seventies." },
+    { "type": "stat", "kicker": "Blue vs red", "value": 5, "prefix": "~", "suffix": "x", "label": "more scattering for *blue* than red", "narration": "How much more? Blue light gets scattered roughly five times more than red light. So as sunlight crosses the atmosphere, the blue part gets bounced all over the sky, while the red part mostly goes straight on." },
+    { "type": "statement", "kicker": "Look up", "headline": "Blue light reaches you from *every direction*", "narration": "That's why the sky looks blue. Wherever you look, away from the Sun, you're seeing blue light that has been scattered towards your eyes by countless air molecules." },
+    { "type": "statement", "kicker": "Plot twist", "headline": "Violet scatters even *more*", "narration": "But wait. Violet light has even shorter waves than blue, so it scatters even more. So why isn't the sky purple?" },
+    { "type": "list", "headline": "Why the sky isn't *violet*", "items": ["The Sun sends out *less* violet than blue", "Some violet is *absorbed* high in the atmosphere", "Our eyes are *less sensitive* to violet"], "narration": "There are three reasons. The Sun gives out less violet light than blue. Some violet is absorbed high up in the atmosphere. And our eyes are much more sensitive to blue. Mix it all together, and our brain sees a blue sky." },
+    { "type": "statement", "kicker": "Evening", "headline": "So why are sunsets *red*?", "narration": "Now the same idea explains sunsets. When the Sun is low on the horizon, its light has to travel through much more air before it reaches you." },
+    { "type": "compare", "left": { "title": "Midday", "text": "Short path through the air. Blue scatters *towards* you." }, "right": { "title": "Sunset", "text": "Long path. Blue is scattered *away* before it arrives." }, "narration": "At midday, the light takes a short path, and blue is scattered towards you from all over the sky. At sunset, the path is so long that most of the blue is scattered away before it arrives. What's left is orange and red." },
+    { "type": "statement", "kicker": "In one sentence", "headline": "Tiny air molecules scatter *blue* light everywhere", "narration": "So, in one sentence: the sky is blue because tiny air molecules scatter short blue waves of sunlight in every direction, much more than the long red ones." },
+    { "type": "outro", "kicker": "Next in the loop", "headline": "Why are sunsets on *Mars* blue?", "narration": "But here's the twist. On Mars, it's the other way around. The daytime sky looks orange, and the sunsets are blue. Why? That's our next question. Subscribe and join the loop." }
+  ],
+  "short": [
+    { "type": "hook", "headline": "Why is the sky *blue*?", "kicker": "It's not the ocean", "narration": "Why is the sky blue? It's not reflecting the ocean. The sky is blue even over a desert." },
+    { "type": "statement", "kicker": "Sunlight", "headline": "Sunlight is *every colour* at once", "narration": "Sunlight is every colour mixed together. Red light has long waves, blue light has short waves." },
+    { "type": "stat", "kicker": "Rayleigh scattering", "value": 5, "prefix": "~", "suffix": "x", "label": "more scattering for *blue*", "narration": "When it hits tiny air molecules, blue light gets scattered about five times more than red." },
+    { "type": "statement", "kicker": "Look up", "headline": "Blue comes from *every direction*", "narration": "So blue light bounces around the whole sky and reaches your eyes from every direction." },
+    { "type": "outro", "kicker": "Full answer on the channel", "headline": "So why isn't it *violet*?", "narration": "But violet scatters even more. So why isn't the sky purple? The full answer is on the channel." }
+  ]
+}
