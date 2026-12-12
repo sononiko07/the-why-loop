@@ -1,0 +1,32 @@
+{
+ "id": "e00a-sun-white",
+ "series": "Why does it happen?",
+ "yt": {
+  "title": "The Sun Isn't Yellow. It's White.",
+  "short_title": "The Sun is actually WHITE #science",
+  "description": "Every kid draws the Sun yellow. Astronauts see something different. Here's what colour the Sun really is, and why it looks yellow from the ground.\n\nSafety: never look directly at the Sun.\n\nSources: NASA - The Sun; NASA Space Place - What color is the Sun?\nImages: NASA, NASA/SDO, NASA (public domain).\n\nSubscribe and join the loop: every answer starts a new question.",
+  "tags": ["what color is the sun", "the sun is white", "sun", "space", "astronomy", "science explained", "the why loop"]
+ },
+ "thumb": {"series": "Why does it happen?", "headline": "The Sun isn't *yellow*", "big": "?", "photo": "photos/iss072e487315.jpg"},
+ "long": [
+  {"type": "hook", "headline": "The Sun isn't *yellow*", "kicker": "Why does it happen?", "narration": "Ask anyone to draw the Sun and they'll grab a yellow crayon. But astronauts in orbit see something different. The Sun is actually white.", "bg": {"photo": "photos/iss072e487315.jpg", "credit": "NASA", "dim": 0.35}},
+  {"type": "statement", "kicker": "Seen from space", "headline": "Above the air, the Sun looks *white*", "narration": "Photos taken from the International Space Station show it clearly. Above the atmosphere, the Sun is a brilliant white disc. No yellow tint at all.", "bg": {"photo": "photos/iss071e439624.jpg", "credit": "NASA", "dim": 0.4}},
+  {"type": "statement", "kicker": "What sunlight is", "headline": "White = *every colour* mixed", "narration": "That's because the Sun gives off every colour of visible light, from violet to red. Mixed together in roughly equal amounts, our eyes see white.", "illus": "prism"},
+  {"type": "statement", "kicker": "The peak", "headline": "The Sun shines brightest in *blue-green*", "narration": "In fact, if you measure the Sun's light carefully, its output peaks somewhere around blue-green. But the curve is so wide that all the colours blend, and the result is white.", "illus": "spectrum"},
+  {"type": "stat", "kicker": "Surface temperature", "value": 5500, "prefix": "~", "suffix": " °C", "label": "is what makes it glow *white*", "narration": "The colour comes from temperature. The Sun's surface is about five thousand five hundred degrees Celsius. At that temperature, a glowing object shines white-hot."},
+  {"type": "statement", "kicker": "So why yellow?", "headline": "Our *air* changes the colour", "narration": "So why does it look yellowish from the ground? Because before sunlight reaches you, it has to pass through the atmosphere.", "bg": {"photo": "photos/STS052-23-022.jpg", "credit": "NASA", "dim": 0.45}},
+  {"type": "statement", "kicker": "A little blue goes missing", "headline": "Air scatters some *blue* away", "narration": "Air molecules scatter some of the blue light out of the direct beam and spread it across the sky. Take a little blue away from white, and what's left looks slightly warmer, more yellow.", "illus": "scatter"},
+  {"type": "compare", "headline": "Same Sun, different *path*", "left": {"title": "Midday", "text": "Short path through air. Looks *white-yellow*." }, "right": {"title": "Sunset", "text": "Long path. Looks *orange* or *red*." }, "narration": "The longer the path through the air, the stronger the effect. That's why the Sun looks almost white at midday and deep orange at sunset."},
+  {"type": "statement", "kicker": "And those orange photos?", "headline": "Many Sun photos use *false colour*", "narration": "What about all those orange and gold pictures from space telescopes? Most use filters that capture light the eye can't see, then add colour so scientists can tell the layers apart.", "bg": {"photo": "photos/GSFC_20171208_Archive_e001208.jpg", "credit": "NASA/SDO", "dim": 0.35}},
+  {"type": "statement", "kicker": "The name is wrong too", "headline": "A *yellow dwarf* that's really white", "narration": "Even astronomers' nickname for our star, a yellow dwarf, is a bit misleading. By colour, it's much closer to a white star.", "bg": {"photo": "photos/PIA26681.jpg", "credit": "NASA/SDO", "dim": 0.5}},
+  {"type": "statement", "kicker": "Important", "headline": "Never look *directly* at the Sun", "narration": "One important note. Never look directly at the Sun, not even for a second, and never through binoculars or a camera. It can permanently damage your eyes."},
+  {"type": "statement", "kicker": "In one sentence", "headline": "The Sun is *white*. Our air makes it look yellow.", "narration": "So, in one sentence: the Sun shines with every colour at once, which makes it white, and our atmosphere scatters a little blue away, which makes it look yellow from the ground.", "bg": {"photo": "photos/AFRC2017-0233-009.jpg", "credit": "NASA", "dim": 0.3}},
+  {"type": "outro", "kicker": "Next in the loop", "headline": "How *hot* is the Sun, really?", "narration": "And here's a strange fact for tomorrow. The Sun's outer atmosphere is hundreds of times hotter than its surface. How hot is the Sun, really? Subscribe and join the loop.", "bg": {"photo": "photos/PIA22661.jpg", "credit": "NASA/SDO", "dim": 0.4}}
+ ],
+ "short": [
+  {"type": "hook", "headline": "The Sun is actually *white*", "kicker": "Not yellow", "narration": "The Sun isn't yellow. Seen from space, it's white.", "bg": {"photo": "photos/iss072e487315.jpg", "credit": "NASA", "dim": 0.35}},
+  {"type": "statement", "kicker": "Why", "headline": "Every colour mixed = *white*", "narration": "It gives off every colour of light at once, and all those colours mixed together look white.", "illus": "prism"},
+  {"type": "statement", "kicker": "So why yellow?", "headline": "Our air scatters some *blue* away", "narration": "From the ground, our air scatters a little blue light away, so the Sun looks slightly yellow.", "illus": "scatter"},
+  {"type": "outro", "kicker": "Never look at it directly", "headline": "At sunset, even *more* blue is lost", "narration": "At sunset, even more blue is lost, so it turns orange. And never look directly at the Sun.", "bg": {"photo": "photos/sts052-15-007.jpg", "credit": "NASA", "dim": 0.35}}
+ ]
+}

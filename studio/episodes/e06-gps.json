@@ -1,33 +1,186 @@
 {
-  "id": "e06-gps",
-  "series": "How does it work?",
-  "yt": {
-    "title": "How Does GPS Know Where You Are? (Einstein Is Involved)",
-    "short_title": "GPS only works because Einstein was right #science",
-    "description": "Your phone finds your position within a few metres, using signals from satellites 20,000 km away. Here's how GPS works - atomic clocks, the speed of light, four satellites, and a correction straight from Einstein's relativity.\n\nSources: GPS.gov - How GPS works and GPS accuracy; NIST - Atomic clocks; Ohio State University - Relativity in the Global Positioning System.\n\nSubscribe and join the loop: every answer starts a new question.",
-    "tags": ["how does gps work", "gps", "relativity", "einstein", "satellites", "physics", "science explained", "the why loop"]
-  },
-  "thumb": { "series": "How does it work?", "headline": "How does *GPS* find you?", "big": "?" },
-  "long": [
-    { "type": "hook", "headline": "How does *GPS* know where you are?", "kicker": "How does it work?", "narration": "Open a map on your phone and a blue dot appears, right where you're standing. Your phone figured that out using signals from satellites more than twenty thousand kilometres away. How?" },
-    { "type": "stat", "kicker": "The constellation", "value": 31, "label": "operational *GPS satellites* orbiting Earth", "narration": "The American GPS system uses a group of about thirty-one working satellites. They're arranged so that, from almost anywhere on Earth, several are always above the horizon." },
-    { "type": "stat", "kicker": "How high?", "value": 20200, "suffix": " km", "label": "above the surface, circling *twice a day*", "narration": "They orbit about twenty thousand two hundred kilometres above the surface, each one circling the Earth roughly twice a day." },
-    { "type": "statement", "kicker": "The secret", "headline": "Each satellite carries *atomic clocks*", "narration": "Here's the secret ingredient. Every GPS satellite carries extremely precise atomic clocks. And all the satellite does, over and over, is broadcast a simple message: this is who I am, this is where I am, and this is exactly what time it is." },
-    { "type": "statement", "kicker": "Your phone only listens", "headline": "Your phone *receives*. It never sends.", "narration": "Your phone doesn't send anything back to the satellites. It just listens. Then it compares the time in each message with the time the signal arrived." },
-    { "type": "stat", "kicker": "Signal trip", "value": 0.07, "decimals": 2, "prefix": "~", "suffix": " s", "label": "for a signal to reach the *ground*", "narration": "The signals travel at the speed of light, and they still take about seven hundredths of a second to reach you. That tiny delay tells your phone how far away each satellite is." },
-    { "type": "steps", "headline": "From time to position", "steps": ["Measure the delay", "Turn it into a distance", "Combine several satellites", "Find the one matching point"], "narration": "Your phone measures the delay, turns it into a distance, and does this for several satellites at once. There's only one point on Earth that's the right distance from all of them. That point is you." },
-    { "type": "statement", "kicker": "Why four?", "headline": "You need at least *four* satellites", "narration": "In theory, three distances are enough to pin down a position. But your phone's clock is cheap and nowhere near as precise as an atomic clock. A fourth satellite lets the phone work out its own clock error and cancel it." },
-    { "type": "stat", "kicker": "Why precision matters", "value": 300, "suffix": " m", "label": "of error from a *one-microsecond* mistake", "narration": "Precision is everything. Light travels about three hundred metres in one millionth of a second. So a clock that's off by just one microsecond would put you hundreds of metres from where you really are." },
-    { "type": "statement", "kicker": "Enter Einstein", "headline": "Satellite clocks run *fast*", "narration": "And here's where it gets wild. Because of Einstein's theories of relativity, time doesn't pass at the same rate up there as it does down here." },
-    { "type": "compare", "headline": "Two effects, one correction", "left": { "title": "Speed", "text": "Fast-moving clocks tick *slower*: about 7 µs per day" }, "right": { "title": "Weaker gravity", "text": "Clocks higher up tick *faster*: about 45 µs per day" }, "narration": "The satellites move fast, which makes their clocks tick slower, by about seven microseconds a day. But they're also far from Earth's gravity, which makes clocks tick faster, by about forty-five microseconds a day." },
-    { "type": "stat", "kicker": "The net effect", "value": 38, "suffix": " µs", "label": "per day that satellite clocks *gain*", "narration": "Put together, the satellite clocks gain about thirty-eight microseconds every day. Engineers correct for it. Without that correction, position errors would grow by kilometres every single day." },
-    { "type": "statement", "kicker": "In one sentence", "headline": "GPS measures *time* to find *place*", "narration": "So, in one sentence: GPS satellites broadcast precise time signals, your phone measures how long they take to arrive, and with relativity taken into account, turns those delays into your exact position." },
-    { "type": "outro", "kicker": "Next in the loop", "headline": "How many *atoms* are in your body?", "narration": "Now from the scale of the planet to the scale of atoms. How many atoms are inside your body right now? The number is ridiculous. That's our next question. Subscribe and join the loop." }
-  ],
-  "short": [
-    { "type": "hook", "headline": "GPS only works because *Einstein* was right", "kicker": "Satellite clocks run fast", "narration": "GPS only works because Einstein was right. Here's why." },
-    { "type": "statement", "kicker": "How GPS works", "headline": "Your phone measures *time*", "narration": "Satellites broadcast the exact time. Your phone measures how long each signal takes to arrive, and turns that into distance." },
-    { "type": "stat", "kicker": "Relativity", "value": 38, "suffix": " µs", "label": "gained per day by *satellite clocks*", "narration": "But up there, time runs faster. Satellite clocks gain about thirty-eight microseconds a day." },
-    { "type": "outro", "kicker": "Full video on the channel", "headline": "Uncorrected: *kilometres* off", "narration": "Without correcting for relativity, GPS would drift by kilometres every single day." }
+ "id": "e06-gps",
+ "series": "How does it work?",
+ "yt": {
+  "title": "How Does GPS Know Where You Are? (Einstein Is Involved)",
+  "short_title": "GPS only works because Einstein was right #science",
+  "description": "Your phone finds your position within a few metres, using signals from satellites 20,000 km away. Here's how GPS works - atomic clocks, the speed of light, four satellites, and a correction straight from Einstein's relativity.\n\nSources: GPS.gov - How GPS works and GPS accuracy; NIST - Atomic clocks; Ohio State University - Relativity in the Global Positioning System.\n\nSubscribe and join the loop: every answer starts a new question.",
+  "tags": [
+   "how does gps work",
+   "gps",
+   "relativity",
+   "einstein",
+   "satellites",
+   "physics",
+   "science explained",
+   "the why loop"
   ]
+ },
+ "thumb": {
+  "series": "How does it work?",
+  "headline": "How does *GPS* find you?",
+  "big": "?",
+  "photo": "photos/GSFC_20171208_Archive_e001586.jpg"
+ },
+ "long": [
+  {
+   "type": "hook",
+   "headline": "How does *GPS* know where you are?",
+   "kicker": "How does it work?",
+   "narration": "Open a map on your phone and a blue dot appears, right where you're standing. Your phone figured that out using signals from satellites more than twenty thousand kilometres away. How?",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001586.jpg",
+    "credit": "NASA",
+    "dim": 0.4
+   }
+  },
+  {
+   "type": "stat",
+   "kicker": "The constellation",
+   "value": 31,
+   "label": "operational *GPS satellites* orbiting Earth",
+   "narration": "The American GPS system uses a group of about thirty-one working satellites. They're arranged so that, from almost anywhere on Earth, several are always above the horizon.",
+   "bg": {
+    "photo": "photos/iss067e141216.jpg",
+    "credit": "NASA",
+    "dim": 0.5
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "How high?",
+   "narration": "They orbit about twenty thousand two hundred kilometres above the surface, each one circling the Earth roughly twice a day.",
+   "illus": "orbits",
+   "headline": "About *20,200 km* up, twice around a day"
+  },
+  {
+   "type": "statement",
+   "kicker": "The secret",
+   "headline": "Each satellite carries *atomic clocks*",
+   "narration": "Here's the secret ingredient. Every GPS satellite carries extremely precise atomic clocks. And all the satellite does, over and over, is broadcast a simple message: this is who I am, this is where I am, and this is exactly what time it is.",
+   "bg": {
+    "photo": "photos/PIA24573.jpg",
+    "credit": "NASA/JPL-Caltech",
+    "dim": 0.6
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "Your phone only listens",
+   "headline": "Your phone *receives*. It never sends.",
+   "narration": "Your phone doesn't send anything back to the satellites. It just listens. Then it compares the time in each message with the time the signal arrived."
+  },
+  {
+   "type": "stat",
+   "kicker": "Signal trip",
+   "value": 0.07,
+   "decimals": 2,
+   "prefix": "~",
+   "suffix": " s",
+   "label": "for a signal to reach the *ground*",
+   "narration": "The signals travel at the speed of light, and they still take about seven hundredths of a second to reach you. That tiny delay tells your phone how far away each satellite is."
+  },
+  {
+   "type": "statement",
+   "narration": "Your phone measures the delay, turns it into a distance, and does this for several satellites at once. There's only one point on Earth that's the right distance from all of them. That point is you.",
+   "illus": "trilat",
+   "headline": "Several distances meet at *one point*",
+   "kicker": "From time to position"
+  },
+  {
+   "type": "statement",
+   "kicker": "Why four?",
+   "headline": "You need at least *four* satellites",
+   "narration": "In theory, three distances are enough to pin down a position. But your phone's clock is cheap and nowhere near as precise as an atomic clock. A fourth satellite lets the phone work out its own clock error and cancel it."
+  },
+  {
+   "type": "stat",
+   "kicker": "Why precision matters",
+   "value": 300,
+   "suffix": " m",
+   "label": "of error from a *one-microsecond* mistake",
+   "narration": "Precision is everything. Light travels about three hundred metres in one millionth of a second. So a clock that's off by just one microsecond would put you hundreds of metres from where you really are."
+  },
+  {
+   "type": "statement",
+   "kicker": "Enter Einstein",
+   "headline": "Satellite clocks run *fast*",
+   "narration": "And here's where it gets wild. Because of Einstein's theories of relativity, time doesn't pass at the same rate up there as it does down here."
+  },
+  {
+   "type": "statement",
+   "narration": "The satellites move fast, which makes their clocks tick slower, by about seven microseconds a day. But they're also far from Earth's gravity, which makes clocks tick faster, by about forty-five microseconds a day.",
+   "illus": "clocks",
+   "headline": "Satellite clocks tick *faster*",
+   "kicker": "Two effects, one correction"
+  },
+  {
+   "type": "stat",
+   "kicker": "The net effect",
+   "value": 38,
+   "suffix": " µs",
+   "label": "per day that satellite clocks *gain*",
+   "narration": "Put together, the satellite clocks gain about thirty-eight microseconds every day. Engineers correct for it. Without that correction, position errors would grow by kilometres every single day."
+  },
+  {
+   "type": "statement",
+   "kicker": "In one sentence",
+   "headline": "GPS measures *time* to find *place*",
+   "narration": "So, in one sentence: GPS satellites broadcast precise time signals, your phone measures how long they take to arrive, and with relativity taken into account, turns those delays into your exact position.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "outro",
+   "kicker": "Next in the loop",
+   "headline": "How many *atoms* are in your body?",
+   "narration": "Now from the scale of the planet to the scale of atoms. How many atoms are inside your body right now? The number is ridiculous. That's our next question. Subscribe and join the loop.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.4
+   }
+  }
+ ],
+ "short": [
+  {
+   "type": "hook",
+   "headline": "GPS only works because *Einstein* was right",
+   "kicker": "Satellite clocks run fast",
+   "narration": "GPS only works because Einstein was right. Here's why.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001586.jpg",
+    "credit": "NASA",
+    "dim": 0.4
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "How GPS works",
+   "headline": "Your phone measures *time*",
+   "narration": "Satellites broadcast the exact time. Your phone measures how long each signal takes to arrive, and turns that into distance.",
+   "illus": "trilat"
+  },
+  {
+   "type": "statement",
+   "kicker": "Relativity",
+   "narration": "But up there, time runs faster. Satellite clocks gain about thirty-eight microseconds a day.",
+   "illus": "clocks",
+   "headline": "Satellite clocks gain *38 µs* a day"
+  },
+  {
+   "type": "outro",
+   "kicker": "Full video on the channel",
+   "headline": "Uncorrected: *kilometres* off",
+   "narration": "Without correcting for relativity, GPS would drift by kilometres every single day.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  }
+ ]
 }

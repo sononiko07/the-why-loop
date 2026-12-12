@@ -18,20 +18,31 @@
  "thumb": {
   "series": "Crazy numbers",
   "headline": "How many *atoms* are in you?",
-  "big": "?"
+  "big": "?",
+  "photo": "photos/GSFC_20171208_Archive_e000842.jpg"
  },
  "long": [
   {
    "type": "hook",
    "headline": "How many *atoms* are in your body?",
    "kicker": "Crazy numbers",
-   "narration": "Everything you are, your bones, your blood, your brain, is built from atoms. So how many atoms does it take to make one human being? The number is absurd."
+   "narration": "Everything you are, your bones, your blood, your brain, is built from atoms. So how many atoms does it take to make one human being? The number is absurd.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.45
+   }
   },
   {
    "type": "statement",
    "kicker": "The answer",
    "headline": "About *7 octillion* atoms",
-   "narration": "For an average adult weighing about seventy kilograms, the estimate is around seven octillion atoms. That's a seven followed by twenty-seven zeros."
+   "narration": "For an average adult weighing about seventy kilograms, the estimate is around seven octillion atoms. That's a seven followed by twenty-seven zeros.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.5
+   }
   },
   {
    "type": "statement",
@@ -49,7 +60,12 @@
    "type": "statement",
    "kicker": "The result",
    "headline": "*16 billion* times the age of the universe",
-   "narration": "About two hundred billion billion years. That's roughly sixteen billion times longer than the universe has existed. You could not count yourself in the lifetime of the cosmos. Not even close."
+   "narration": "About two hundred billion billion years. That's roughly sixteen billion times longer than the universe has existed. You could not count yourself in the lifetime of the cosmos. Not even close.",
+   "bg": {
+    "photo": "photos/iss067e141216.jpg",
+    "credit": "NASA",
+    "dim": 0.5
+   }
   },
   {
    "type": "list",
@@ -59,7 +75,8 @@
     "*Oxygen*: about 1 in 4",
     "*Carbon*: about 1 in 8"
    ],
-   "narration": "So what are you made of? By count, mostly hydrogen. About six out of every ten atoms in your body are hydrogen. Then oxygen, about one in four, and carbon, about one in eight. Everything else, nitrogen, calcium, iron and the rest, shares what's left."
+   "narration": "So what are you made of? By count, mostly hydrogen. About six out of every ten atoms in your body are hydrogen. Then oxygen, about one in four, and carbon, about one in eight. Everything else, nitrogen, calcium, iron and the rest, shares what's left.",
+   "illus": "composition"
   },
   {
    "type": "compare",
@@ -78,7 +95,8 @@
    "type": "statement",
    "kicker": "Mostly empty",
    "headline": "Atoms are almost *entirely empty space*",
-   "narration": "Here's a stranger fact. Each atom is almost entirely empty. If an atom were the size of a stadium, its nucleus would be about the size of a pea in the middle. The rest is a cloud of electrons and a lot of nothing."
+   "narration": "Here's a stranger fact. Each atom is almost entirely empty. If an atom were the size of a stadium, its nucleus would be about the size of a pea in the middle. The rest is a cloud of electrons and a lot of nothing.",
+   "illus": "atom"
   },
   {
    "type": "steps",
@@ -95,7 +113,12 @@
    "type": "statement",
    "kicker": "Literally",
    "headline": "You are made of *stardust*",
-   "narration": "So when people say you're made of stardust, it's not poetry. It's chemistry. Most of the atoms in your body that are heavier than hydrogen were made inside stars."
+   "narration": "So when people say you're made of stardust, it's not poetry. It's chemistry. Most of the atoms in your body that are heavier than hydrogen were made inside stars.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.45
+   }
   },
   {
    "type": "statement",
@@ -107,7 +130,12 @@
    "type": "statement",
    "kicker": "In one sentence",
    "headline": "You're about *7 octillion* atoms of old starlight",
-   "narration": "So, in one sentence: your body holds about seven octillion atoms, mostly hydrogen from the Big Bang and heavier atoms forged in ancient stars."
+   "narration": "So, in one sentence: your body holds about seven octillion atoms, mostly hydrogen from the Big Bang and heavier atoms forged in ancient stars.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.5
+   }
   },
   {
    "type": "outro",
@@ -121,7 +149,12 @@
    "type": "hook",
    "headline": "You are *7 octillion* atoms",
    "kicker": "A 7 with 27 zeros",
-   "narration": "Your body is made of about seven octillion atoms. That's a seven followed by twenty-seven zeros."
+   "narration": "Your body is made of about seven octillion atoms. That's a seven followed by twenty-seven zeros.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.45
+   }
   },
   {
    "type": "statement",
@@ -133,13 +166,19 @@
    "type": "statement",
    "kicker": "What they are",
    "headline": "6 in 10 are *hydrogen*",
-   "narration": "About six out of every ten of your atoms are hydrogen, made shortly after the Big Bang."
+   "narration": "About six out of every ten of your atoms are hydrogen, made shortly after the Big Bang.",
+   "illus": "composition"
   },
   {
    "type": "outro",
    "kicker": "Full video on the channel",
    "headline": "The rest came from *stars*",
-   "narration": "And most of the heavier ones were forged inside ancient stars. You're literally stardust."
+   "narration": "And most of the heavier ones were forged inside ancient stars. You're literally stardust.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble",
+    "dim": 0.45
+   }
   }
  ]
 }

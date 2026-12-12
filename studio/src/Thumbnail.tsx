@@ -1,10 +1,10 @@
 import React from "react";
-import { AbsoluteFill } from "remotion";
+import { AbsoluteFill, Img, staticFile } from "remotion";
 import { BODY, C, HEAD, loadBrandFonts } from "./brand";
 
 loadBrandFonts();
 
-export type ThumbProps = { series: string; headline: string; big: string };
+export type ThumbProps = { series: string; headline: string; big: string; photo?: string };
 
 const Rich: React.FC<{ text: string }> = ({ text }) => (
   <>
@@ -18,9 +18,15 @@ const Rich: React.FC<{ text: string }> = ({ text }) => (
   </>
 );
 
-export const Thumbnail: React.FC<ThumbProps> = ({ series, headline, big }) => (
+export const Thumbnail: React.FC<ThumbProps> = ({ series, headline, big, photo }) => (
   <AbsoluteFill style={{ backgroundColor: C.night, overflow: "hidden" }}>
-    <div style={{ position: "absolute", left: 790, top: 140, width: 470, height: 470, borderRadius: "50%", background: C.signal }} />
+    {photo ? (
+      <div style={{ position: "absolute", left: 740, top: 110, width: 520, height: 520, borderRadius: "50%", overflow: "hidden", border: `12px solid ${C.signal}` }}>
+        <Img src={staticFile(photo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </div>
+    ) : (
+      <div style={{ position: "absolute", left: 790, top: 140, width: 470, height: 470, borderRadius: "50%", background: C.signal }} />
+    )}
     <div
       style={{
         position: "absolute",
@@ -28,13 +34,13 @@ export const Thumbnail: React.FC<ThumbProps> = ({ series, headline, big }) => (
         top: 140,
         width: 470,
         height: 470,
-        display: "flex",
         alignItems: "center",
         justifyContent: "center",
         fontFamily: HEAD,
         fontWeight: 700,
         fontSize: big.length > 3 ? 150 : 220,
         color: C.night,
+        display: photo ? "none" : "flex",
         letterSpacing: -6,
       }}
     >

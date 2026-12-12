@@ -23,12 +23,21 @@ for fmt in ("long", "short"):
     out = []
     for i, s in enumerate(scenes):
         rel = f"audio/{ep['id']}/{fmt}/{i:02d}.wav"
-        samples, sr = k.create(s["narration"], voice=voice, speed=1.0, lang=lang)
-        sf.write(os.path.join(ROOT, "public", rel), samples, sr)
-        af = math.ceil(len(samples) / sr * FPS)
+        full = os.path.join(ROOT, "public", rel)
+        cache = full + ".txt"
+        if os.path.exists(full) and os.path.exists(cache) and open(cache).read() == voice + "|" + s["narration"]:
+            info = sf.info(full); af = math.ceil(info.frames / info.samplerate * FPS)
+        else:
+            samples, sr = k.create(s["narration"], voice=voice, speed=1.0, lang=lang)
+            sf.write(full, samples, sr); open(cache, "w").write(voice + "|" + s["narration"])
+            af = math.ceil(len(samples) / sr * FPS)
         extra = 30 if s["type"] == "outro" else PAD
         out.append({**s, "audio": rel, "audioFrames": af, "frames": af + extra})
-    props = {"vertical": fmt == "short", "captions": fmt == "short", "series": ep["series"], "scenes": out}
+    total = sum(x["frames"] for x in out) / FPS
+    mrel = f"music/{ep['id']}-{fmt}.wav"
+    import subprocess
+    subprocess.run(["python3", "-I", os.path.join(ROOT, "tools", "music.py"), str(total), os.path.join(ROOT, "public", mrel), str(abs(hash(ep["id"])) % 1000)], check=True)
+    props = {"vertical": fmt == "short", "captions": fmt == "short", "series": ep["series"], "music": mrel, "scenes": out}
     os.makedirs(os.path.join(ROOT, "props"), exist_ok=True)
     p = os.path.join(ROOT, "props", f"{ep['id']}-{fmt}.json")
     json.dump(props, open(p, "w"))

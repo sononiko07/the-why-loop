@@ -1,33 +1,189 @@
 {
-  "id": "e04-ice-floats",
-  "series": "How does it work?",
-  "yt": {
-    "title": "Why Does Ice Float? (Water Is Weirder Than You Think)",
-    "short_title": "Ice shouldn't float. Here's why it does #science",
-    "description": "Almost every solid sinks in its own liquid. Ice floats - and if it didn't, life on Earth might look very different. Here's the strange molecular trick behind it.\n\nSources: USGS Water Science School - Ice, snow and glaciers; Encyclopaedia Britannica - Water: structure of ice; NOAA - icebergs.\n\nSubscribe and join the loop: every answer starts a new question.",
-    "tags": ["why does ice float", "water", "hydrogen bonds", "density", "chemistry", "science explained", "the why loop"]
-  },
-  "thumb": { "series": "How does it work?", "headline": "Why does ice *float*?", "big": "?" },
-  "long": [
-    { "type": "hook", "headline": "Why does ice *float*?", "kicker": "How does it work?", "narration": "Drop a cube of solid wax into melted wax and it sinks. Same with most metals and most solids. Solids are usually denser than their liquids. But ice floats. Why is water the exception?" },
-    { "type": "statement", "kicker": "The rule", "headline": "Solids are usually *denser* than liquids", "narration": "Here's the normal rule. When a liquid cools down and freezes, its molecules slow down and pack together more tightly. Tighter packing means more mass in the same space, so the solid sinks." },
-    { "type": "statement", "kicker": "Water breaks it", "headline": "Water *expands* when it freezes", "narration": "Water does the opposite. When it freezes, it actually takes up more space. That's why a full bottle of water can crack in the freezer." },
-    { "type": "stat", "kicker": "How much bigger?", "value": 9, "prefix": "~", "suffix": "%", "label": "more volume as *ice* than as water", "narration": "Ice takes up about nine percent more space than the same amount of liquid water. Same mass, more space, which means lower density. And anything less dense than water floats on it." },
-    { "type": "statement", "kicker": "The molecule", "headline": "Water is *H2O*, shaped like a *V*", "narration": "To see why, zoom in on a single water molecule. One oxygen atom, two hydrogen atoms, arranged in a bent V shape. The oxygen end is slightly negative and the hydrogen ends are slightly positive." },
-    { "type": "statement", "kicker": "Hydrogen bonds", "headline": "Molecules *pull* on each other", "narration": "Those opposite charges attract. The hydrogen of one molecule is pulled towards the oxygen of its neighbour. These links are called hydrogen bonds." },
-    { "type": "compare", "headline": "Liquid vs solid", "left": { "title": "Liquid water", "text": "Bonds constantly *break and reform*. Molecules crowd close." }, "right": { "title": "Ice", "text": "Bonds lock into an *open hexagon* pattern." }, "narration": "In liquid water, hydrogen bonds break and reform all the time, so molecules can crowd close together. But in ice, the bonds lock every molecule into a rigid, open pattern of hexagons, with lots of empty space inside." },
-    { "type": "statement", "kicker": "Look at a snowflake", "headline": "That's why snowflakes have *six sides*", "narration": "You can actually see this pattern. It's the reason snowflakes grow with six arms. The hexagon is built right into the structure of ice." },
-    { "type": "stat", "kicker": "Icebergs", "value": 90, "prefix": "~", "suffix": "%", "label": "of an iceberg sits *below* the surface", "narration": "Ice is only a little less dense than water, so it floats low. About ninety percent of an iceberg hides beneath the surface. That's where the phrase the tip of the iceberg comes from." },
-    { "type": "stat", "kicker": "Another oddity", "value": 4, "suffix": "°C", "label": "the temperature where water is *densest*", "narration": "There's one more odd detail. Liquid water is densest at about four degrees Celsius. Colder water, closer to freezing, is lighter and rises to the top." },
-    { "type": "steps", "headline": "Why lakes freeze from the top", "steps": ["Cold water rises", "Ice forms on the surface", "Ice insulates the water below"], "narration": "That's why lakes freeze from the top down. The coldest water rises, freezes into a lid of ice, and that ice insulates the water underneath." },
-    { "type": "statement", "kicker": "Why it matters", "headline": "Floating ice *protects* life", "narration": "This matters a lot. If ice sank, lakes and seas could freeze from the bottom up, solid, every winter. Floating ice keeps the water below liquid, so fish and other life can survive the cold." },
-    { "type": "statement", "kicker": "In one sentence", "headline": "Ice locks water into an *open* structure", "narration": "So, in one sentence: when water freezes, hydrogen bonds lock its molecules into an open hexagonal structure, which takes up more space, so ice is lighter than water and floats." },
-    { "type": "outro", "kicker": "Next in the loop", "headline": "How does a microwave heat *food*?", "narration": "Speaking of water molecules, they're also the secret behind one of the most common machines in your kitchen. How does a microwave heat food? That's our next question. Subscribe and join the loop." }
-  ],
-  "short": [
-    { "type": "hook", "headline": "Ice *shouldn't* float", "kicker": "Water breaks the rules", "narration": "Most solids sink in their own liquid. Ice floats. Here's why." },
-    { "type": "stat", "kicker": "When water freezes", "value": 9, "prefix": "~", "suffix": "%", "label": "it *expands* by about this much", "narration": "When water freezes, it expands by about nine percent. More space, same mass, so ice is lighter." },
-    { "type": "statement", "kicker": "The reason", "headline": "Ice locks into *open hexagons*", "narration": "Hydrogen bonds lock the molecules into an open hexagon pattern, full of empty space. That's also why snowflakes have six sides." },
-    { "type": "outro", "kicker": "Full video on the channel", "headline": "Lakes freeze from the *top*", "narration": "And because ice floats, lakes freeze from the top, keeping the water below liquid for fish to survive." }
+ "id": "e04-ice-floats",
+ "series": "How does it work?",
+ "yt": {
+  "title": "Why Does Ice Float? (Water Is Weirder Than You Think)",
+  "short_title": "Ice shouldn't float. Here's why it does #science",
+  "description": "Almost every solid sinks in its own liquid. Ice floats - and if it didn't, life on Earth might look very different. Here's the strange molecular trick behind it.\n\nSources: USGS Water Science School - Ice, snow and glaciers; Encyclopaedia Britannica - Water: structure of ice; NOAA - icebergs.\n\nSubscribe and join the loop: every answer starts a new question.",
+  "tags": [
+   "why does ice float",
+   "water",
+   "hydrogen bonds",
+   "density",
+   "chemistry",
+   "science explained",
+   "the why loop"
   ]
+ },
+ "thumb": {
+  "series": "How does it work?",
+  "headline": "Why does ice *float*?",
+  "big": "?",
+  "photo": "photos/GSFC_20171208_Archive_e001605.jpg"
+ },
+ "long": [
+  {
+   "type": "hook",
+   "headline": "Why does ice *float*?",
+   "kicker": "How does it work?",
+   "narration": "Drop a cube of solid wax into melted wax and it sinks. Same with most metals and most solids. Solids are usually denser than their liquids. But ice floats. Why is water the exception?",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "The rule",
+   "headline": "Solids are usually *denser* than liquids",
+   "narration": "Here's the normal rule. When a liquid cools down and freezes, its molecules slow down and pack together more tightly. Tighter packing means more mass in the same space, so the solid sinks."
+  },
+  {
+   "type": "statement",
+   "kicker": "Water breaks it",
+   "headline": "Water *expands* when it freezes",
+   "narration": "Water does the opposite. When it freezes, it actually takes up more space. That's why a full bottle of water can crack in the freezer.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001527.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "stat",
+   "kicker": "How much bigger?",
+   "value": 9,
+   "prefix": "~",
+   "suffix": "%",
+   "label": "more volume as *ice* than as water",
+   "narration": "Ice takes up about nine percent more space than the same amount of liquid water. Same mass, more space, which means lower density. And anything less dense than water floats on it."
+  },
+  {
+   "type": "statement",
+   "kicker": "The molecule",
+   "headline": "Water is *H2O*, shaped like a *V*",
+   "narration": "To see why, zoom in on a single water molecule. One oxygen atom, two hydrogen atoms, arranged in a bent V shape. The oxygen end is slightly negative and the hydrogen ends are slightly positive.",
+   "illus": "h2o"
+  },
+  {
+   "type": "statement",
+   "kicker": "Hydrogen bonds",
+   "headline": "Molecules *pull* on each other",
+   "narration": "Those opposite charges attract. The hydrogen of one molecule is pulled towards the oxygen of its neighbour. These links are called hydrogen bonds."
+  },
+  {
+   "type": "statement",
+   "narration": "In liquid water, hydrogen bonds break and reform all the time, so molecules can crowd close together. But in ice, the bonds lock every molecule into a rigid, open pattern of hexagons, with lots of empty space inside.",
+   "illus": "lattice",
+   "headline": "Ice locks molecules into *open hexagons*",
+   "kicker": "Liquid vs solid"
+  },
+  {
+   "type": "statement",
+   "kicker": "Look at a snowflake",
+   "headline": "That's why snowflakes have *six sides*",
+   "narration": "You can actually see this pattern. It's the reason snowflakes grow with six arms. The hexagon is built right into the structure of ice."
+  },
+  {
+   "type": "stat",
+   "kicker": "Icebergs",
+   "value": 90,
+   "prefix": "~",
+   "suffix": "%",
+   "label": "of an iceberg sits *below* the surface",
+   "narration": "Ice is only a little less dense than water, so it floats low. About ninety percent of an iceberg hides beneath the surface. That's where the phrase the tip of the iceberg comes from.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e000909.jpg",
+    "credit": "NASA",
+    "dim": 0.55
+   }
+  },
+  {
+   "type": "stat",
+   "kicker": "Another oddity",
+   "value": 4,
+   "suffix": "°C",
+   "label": "the temperature where water is *densest*",
+   "narration": "There's one more odd detail. Liquid water is densest at about four degrees Celsius. Colder water, closer to freezing, is lighter and rises to the top."
+  },
+  {
+   "type": "steps",
+   "headline": "Why lakes freeze from the top",
+   "steps": [
+    "Cold water rises",
+    "Ice forms on the surface",
+    "Ice insulates the water below"
+   ],
+   "narration": "That's why lakes freeze from the top down. The coldest water rises, freezes into a lid of ice, and that ice insulates the water underneath."
+  },
+  {
+   "type": "statement",
+   "kicker": "Why it matters",
+   "headline": "Floating ice *protects* life",
+   "narration": "This matters a lot. If ice sank, lakes and seas could freeze from the bottom up, solid, every winter. Floating ice keeps the water below liquid, so fish and other life can survive the cold.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001527.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "In one sentence",
+   "headline": "Ice locks water into an *open* structure",
+   "narration": "So, in one sentence: when water freezes, hydrogen bonds lock its molecules into an open hexagonal structure, which takes up more space, so ice is lighter than water and floats.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA",
+    "dim": 0.5
+   }
+  },
+  {
+   "type": "outro",
+   "kicker": "Next in the loop",
+   "headline": "How does a microwave heat *food*?",
+   "narration": "Speaking of water molecules, they're also the secret behind one of the most common machines in your kitchen. How does a microwave heat food? That's our next question. Subscribe and join the loop."
+  }
+ ],
+ "short": [
+  {
+   "type": "hook",
+   "headline": "Ice *shouldn't* float",
+   "kicker": "Water breaks the rules",
+   "narration": "Most solids sink in their own liquid. Ice floats. Here's why.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "stat",
+   "kicker": "When water freezes",
+   "value": 9,
+   "prefix": "~",
+   "suffix": "%",
+   "label": "it *expands* by about this much",
+   "narration": "When water freezes, it expands by about nine percent. More space, same mass, so ice is lighter."
+  },
+  {
+   "type": "statement",
+   "kicker": "The reason",
+   "headline": "Ice locks into *open hexagons*",
+   "narration": "Hydrogen bonds lock the molecules into an open hexagon pattern, full of empty space. That's also why snowflakes have six sides.",
+   "illus": "lattice"
+  },
+  {
+   "type": "outro",
+   "kicker": "Full video on the channel",
+   "headline": "Lakes freeze from the *top*",
+   "narration": "And because ice floats, lakes freeze from the top, keeping the water below liquid for fish to survive.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e000909.jpg",
+    "credit": "NASA",
+    "dim": 0.4
+   }
+  }
+ ]
 }

@@ -11,6 +11,7 @@ import {
 } from "remotion";
 import { Audio } from "@remotion/media";
 import { BODY, C, HEAD, loadBrandFonts } from "./brand";
+import { Bg, Illustration, PhotoBg } from "./visuals";
 
 loadBrandFonts();
 
@@ -33,12 +34,15 @@ export type Scene = {
   left?: Card;
   right?: Card;
   steps?: string[];
+  bg?: Bg;
+  illus?: string;
 };
 
 export type EpisodeProps = {
   vertical: boolean;
   captions: boolean;
   series: string;
+  music?: string;
   scenes: Scene[];
 };
 
@@ -163,22 +167,50 @@ const Kicker: React.FC<{ text?: string; v: boolean }> = ({ text, v }) =>
     </div>
   ) : null;
 
-const Headline: React.FC<{ text: string; v: boolean; size?: number }> = ({ text, v, size }) => (
-  <div
-    style={{
-      fontFamily: HEAD,
-      fontWeight: 700,
-      fontSize: size ?? (v ? 96 : 104),
-      lineHeight: 1.05,
-      letterSpacing: -2,
-      color: C.paper,
-      textAlign: "center",
-      overflowWrap: "anywhere",
-    }}
-  >
-    <Rich text={text} />
-  </div>
-);
+const Headline: React.FC<{ text: string; v: boolean; size?: number; align?: "center" | "left" }> = ({ text, v, size, align = "center" }) => {
+  const f = useCurrentFrame();
+  let hl = false;
+  const words = text.split(" ").map((raw) => {
+    const startHl = raw.startsWith("*");
+    if (startHl) hl = true;
+    const on = hl;
+    const m = raw.match(/\*([^\w*]*)$/);
+    if (m && raw.length > 1) hl = false;
+    const tail = m ? m[1] : "";
+    return { w: raw.replace(/\*/g, "").slice(0, raw.replace(/\*/g, "").length - tail.length), on, tail };
+  });
+  return (
+    <div
+      style={{
+        fontFamily: HEAD,
+        fontWeight: 700,
+        fontSize: size ?? (v ? 96 : 104),
+        lineHeight: 1.05,
+        letterSpacing: -2,
+        color: C.paper,
+        textAlign: align,
+        overflowWrap: "anywhere",
+        textShadow: "0 4px 30px rgba(0,0,0,0.45)",
+      }}
+    >
+      {words.map((wd, i) => (
+        <span
+          key={i}
+          style={{
+            display: "inline-block",
+            marginRight: "0.25em",
+            color: wd.on ? C.spark : C.paper,
+            opacity: interpolate(f, [4 + i * 3, 12 + i * 3], [0, 1], clamp),
+            translate: `0px ${interpolate(f, [4 + i * 3, 16 + i * 3], [24, 0], { ...clamp, easing: ease })}px`,
+          }}
+        >
+          {wd.w}
+          {wd.tail ? <span style={{ color: C.paper }}>{wd.tail}</span> : null}
+        </span>
+      ))}
+    </div>
+  );
+};
 
 const SceneView: React.FC<{ s: Scene; v: boolean }> = ({ s, v }) => {
   const f = useCurrentFrame();
@@ -192,6 +224,21 @@ const SceneView: React.FC<{ s: Scene; v: boolean }> = ({ s, v }) => {
     maxWidth: maxW,
   };
 
+  if (s.illus) {
+    return (
+      <div style={{ display: "flex", flexDirection: v ? "column" : "row", alignItems: "center", gap: v ? 40 : 60, width: v ? 960 : 1760 }}>
+        <div style={{ flex: v ? undefined : "0 0 880px" }}>
+          <Illustration name={s.illus} w={v ? 900 : 880} />
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 24, alignItems: v ? "center" : "flex-start", flex: 1 }}>
+          <Appear delay={0}>
+            <Kicker text={s.kicker} v={v} />
+          </Appear>
+          <Headline text={s.headline ?? ""} v={v} size={v ? 84 : 80} align={v ? "center" : "left"} />
+        </div>
+      </div>
+    );
+  }
   switch (s.type) {
     case "hook":
       return (
@@ -464,7 +511,7 @@ const Progress: React.FC = () => {
   );
 };
 
-export const Episode: React.FC<EpisodeProps> = ({ vertical, captions, scenes }) => {
+export const Episode: React.FC<EpisodeProps> = ({ vertical, captions, scenes, music }) => {
   let from = 0;
   return (
     <AbsoluteFill>
@@ -474,6 +521,13 @@ export const Episode: React.FC<EpisodeProps> = ({ vertical, captions, scenes }) 
         from += s.frames;
         return (
           <Sequence key={i} name={`${i + 1}-${s.type}`} from={start} durationInFrames={s.frames}>
+            {s.bg ? <PhotoBg bg={s.bg} frames={s.frames} seed={i} /> : null}
+            {i > 0 ? <Audio src={staticFile("sfx/whoosh.wav")} volume={0.35} /> : null}
+            {s.type === "stat" ? (
+              <Sequence from={Math.round(1.4 * 30)} layout="none">
+                <Audio src={staticFile("sfx/ding.wav")} volume={0.12} />
+              </Sequence>
+            ) : null}
             <SceneShell frames={s.frames}>
               <SceneView s={s} v={vertical} />
             </SceneShell>
@@ -482,6 +536,7 @@ export const Episode: React.FC<EpisodeProps> = ({ vertical, captions, scenes }) 
           </Sequence>
         );
       })}
+      {music ? <Audio src={staticFile(music)} volume={0.16} /> : null}
       <Progress />
     </AbsoluteFill>
   );

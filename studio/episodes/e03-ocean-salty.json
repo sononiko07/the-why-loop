@@ -1,33 +1,187 @@
 {
-  "id": "e03-ocean-salty",
-  "series": "Why does it happen?",
-  "yt": {
-    "title": "Why Is the Ocean Salty? (When Rain and Rivers Aren't)",
-    "short_title": "Rivers are fresh. So why is the ocean salty? #science",
-    "description": "Rain is fresh. Rivers are fresh. So where does all the salt in the ocean come from? The answer involves rocks, rain, undersea volcanoes and hundreds of millions of years of evaporation.\n\nSources: NOAA Ocean Service - Why is the ocean salty?; USGS Water Science School - Why is the ocean salty?\n\nSubscribe and join the loop: every answer starts a new question.",
-    "tags": ["why is the ocean salty", "ocean", "salt", "earth science", "science explained", "the why loop"]
-  },
-  "thumb": { "series": "Why does it happen?", "headline": "Why is the ocean *salty*?", "big": "?" },
-  "long": [
-    { "type": "hook", "headline": "Why is the ocean *salty*?", "kicker": "Why does it happen?", "narration": "Rain is fresh water. Rivers are fresh water. And rivers pour into the ocean all day, every day. So why is the ocean salty? The answer starts with rocks." },
-    { "type": "stat", "kicker": "How salty?", "value": 35, "suffix": " g", "label": "of salt in every *litre* of seawater", "narration": "First, how salty are we talking? On average, every litre of seawater holds about thirty-five grams of dissolved salt. That's roughly three and a half percent." },
-    { "type": "statement", "kicker": "Step one", "headline": "Rain is *slightly acidic*", "narration": "It starts in the sky. As rain falls, it absorbs a little carbon dioxide from the air, which turns it very slightly acidic. Not dangerous, but just enough to slowly eat into rock." },
-    { "type": "steps", "headline": "From mountain to sea", "steps": ["Rain wears down rocks", "Minerals dissolve into water", "Rivers carry them to the sea"], "narration": "Over time, rain wears down rocks on land. Tiny amounts of minerals dissolve into the water, and rivers carry those dissolved minerals all the way down to the sea." },
-    { "type": "statement", "kicker": "Wait a second", "headline": "Rivers *are* a tiny bit salty", "narration": "So rivers do contain salt. Just so little that we can't taste it. The concentration is far too low to notice in a glass of water." },
-    { "type": "compare", "headline": "The ocean is a *one-way* trap", "left": { "title": "Water", "text": "Evaporates and *leaves* as rain" }, "right": { "title": "Salt", "text": "Can't evaporate, so it *stays behind*" }, "narration": "Here's the trick. When the Sun heats the ocean, water evaporates, rises into clouds and falls again as fresh rain. But the salt can't evaporate. It stays behind in the sea." },
-    { "type": "statement", "kicker": "Repeat for ages", "headline": "*Hundreds of millions* of years", "narration": "Now repeat that cycle for hundreds of millions of years. Rivers keep delivering a little salt, the Sun keeps removing fresh water, and the salt slowly builds up." },
-    { "type": "statement", "kicker": "A second source", "headline": "Salt also comes from *below*", "narration": "There's a second source too. On the sea floor, hydrothermal vents and underwater volcanoes release minerals directly into the ocean from inside the Earth." },
-    { "type": "list", "headline": "What's in sea salt?", "items": ["Mostly *sodium* and *chloride*", "Plus magnesium, sulfate, calcium and potassium", "Together they make the salty taste"], "narration": "Most of that salt is sodium and chloride, the same ingredients as table salt. There's also magnesium, sulfate, calcium and potassium mixed in." },
-    { "type": "stat", "kicker": "If we took it all out", "value": 150, "prefix": ">", "suffix": " m", "label": "of salt covering *all the land* on Earth", "narration": "How much salt is out there? According to NOAA, if you removed all the salt from the ocean and spread it evenly over Earth's land, it would form a layer more than one hundred and fifty metres thick. About as tall as a forty-storey building." },
-    { "type": "statement", "kicker": "But it's stable", "headline": "The ocean isn't getting *saltier*", "narration": "So is the ocean getting saltier every year? Not really. Salt is also removed, trapped in sediments on the sea floor. Over long timescales, what comes in and what goes out roughly balance." },
-    { "type": "compare", "headline": "Not all water is equal", "left": { "title": "Ocean", "text": "About *3.5%* salt" }, "right": { "title": "Dead Sea", "text": "Close to *10 times* saltier" }, "narration": "And some places are saltier than others. In lakes with no outlet, like the Dead Sea, water only escapes by evaporating. The result is water close to ten times saltier than the ocean." },
-    { "type": "statement", "kicker": "In one sentence", "headline": "Rivers bring salt in. *Only water* gets out.", "narration": "So, in one sentence: rivers and undersea vents carry salt into the ocean, but only fresh water can leave by evaporation, so the salt stays and builds up." },
-    { "type": "outro", "kicker": "Next in the loop", "headline": "Why does *ice* float?", "narration": "And here's something strange about water. Almost every solid sinks in its own liquid. Ice floats. Why? That's our next question. Subscribe and join the loop." }
-  ],
-  "short": [
-    { "type": "hook", "headline": "Why is the ocean *salty*?", "kicker": "Rivers are fresh", "narration": "Rivers are fresh water, and they flow into the sea. So why is the ocean salty?" },
-    { "type": "steps", "headline": "Salt's one-way trip", "steps": ["Rain wears down rocks", "Rivers carry minerals", "The sea keeps them"], "narration": "Rain slowly wears down rocks, and rivers carry tiny amounts of dissolved minerals into the sea." },
-    { "type": "statement", "kicker": "The trap", "headline": "Water leaves. *Salt stays.*", "narration": "The Sun evaporates the water, but the salt can't evaporate. It stays behind, for hundreds of millions of years." },
-    { "type": "outro", "kicker": "Full video on the channel", "headline": "A layer over *150 m* thick", "narration": "Spread over all the land on Earth, the ocean's salt would make a layer over one hundred and fifty metres thick." }
+ "id": "e03-ocean-salty",
+ "series": "Why does it happen?",
+ "yt": {
+  "title": "Why Is the Ocean Salty? (When Rain and Rivers Aren't)",
+  "short_title": "Rivers are fresh. So why is the ocean salty? #science",
+  "description": "Rain is fresh. Rivers are fresh. So where does all the salt in the ocean come from? The answer involves rocks, rain, undersea volcanoes and hundreds of millions of years of evaporation.\n\nSources: NOAA Ocean Service - Why is the ocean salty?; USGS Water Science School - Why is the ocean salty?\n\nSubscribe and join the loop: every answer starts a new question.",
+  "tags": [
+   "why is the ocean salty",
+   "ocean",
+   "salt",
+   "earth science",
+   "science explained",
+   "the why loop"
   ]
+ },
+ "thumb": {
+  "series": "Why does it happen?",
+  "headline": "Why is the ocean *salty*?",
+  "big": "?",
+  "photo": "photos/iss071e449837.jpg"
+ },
+ "long": [
+  {
+   "type": "hook",
+   "headline": "Why is the ocean *salty*?",
+   "kicker": "Why does it happen?",
+   "narration": "Rain is fresh water. Rivers are fresh water. And rivers pour into the ocean all day, every day. So why is the ocean salty? The answer starts with rocks.",
+   "bg": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA",
+    "dim": 0.4
+   }
+  },
+  {
+   "type": "stat",
+   "kicker": "How salty?",
+   "value": 35,
+   "suffix": " g",
+   "label": "of salt in every *litre* of seawater",
+   "narration": "First, how salty are we talking? On average, every litre of seawater holds about thirty-five grams of dissolved salt. That's roughly three and a half percent."
+  },
+  {
+   "type": "statement",
+   "kicker": "Step one",
+   "headline": "Rain is *slightly acidic*",
+   "narration": "It starts in the sky. As rain falls, it absorbs a little carbon dioxide from the air, which turns it very slightly acidic. Not dangerous, but just enough to slowly eat into rock."
+  },
+  {
+   "type": "statement",
+   "narration": "Over time, rain wears down rocks on land. Tiny amounts of minerals dissolve into the water, and rivers carry those dissolved minerals all the way down to the sea.",
+   "illus": "cycle",
+   "headline": "From mountain to *sea*",
+   "kicker": "Step two"
+  },
+  {
+   "type": "statement",
+   "kicker": "Wait a second",
+   "headline": "Rivers *are* a tiny bit salty",
+   "narration": "So rivers do contain salt. Just so little that we can't taste it. The concentration is far too low to notice in a glass of water."
+  },
+  {
+   "type": "statement",
+   "narration": "Here's the trick. When the Sun heats the ocean, water evaporates, rises into clouds and falls again as fresh rain. But the salt can't evaporate. It stays behind in the sea.",
+   "illus": "cycle",
+   "headline": "Water leaves. *Salt stays.*",
+   "kicker": "The one-way trap"
+  },
+  {
+   "type": "statement",
+   "kicker": "Repeat for ages",
+   "headline": "*Hundreds of millions* of years",
+   "narration": "Now repeat that cycle for hundreds of millions of years. Rivers keep delivering a little salt, the Sun keeps removing fresh water, and the salt slowly builds up.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "A second source",
+   "headline": "Salt also comes from *below*",
+   "narration": "There's a second source too. On the sea floor, hydrothermal vents and underwater volcanoes release minerals directly into the ocean from inside the Earth."
+  },
+  {
+   "type": "list",
+   "headline": "What's in sea salt?",
+   "items": [
+    "Mostly *sodium* and *chloride*",
+    "Plus magnesium, sulfate, calcium and potassium",
+    "Together they make the salty taste"
+   ],
+   "narration": "Most of that salt is sodium and chloride, the same ingredients as table salt. There's also magnesium, sulfate, calcium and potassium mixed in."
+  },
+  {
+   "type": "stat",
+   "kicker": "If we took it all out",
+   "value": 150,
+   "prefix": ">",
+   "suffix": " m",
+   "label": "of salt covering *all the land* on Earth",
+   "narration": "How much salt is out there? According to NOAA, if you removed all the salt from the ocean and spread it evenly over Earth's land, it would form a layer more than one hundred and fifty metres thick. About as tall as a forty-storey building."
+  },
+  {
+   "type": "statement",
+   "kicker": "But it's stable",
+   "headline": "The ocean isn't getting *saltier*",
+   "narration": "So is the ocean getting saltier every year? Not really. Salt is also removed, trapped in sediments on the sea floor. Over long timescales, what comes in and what goes out roughly balance."
+  },
+  {
+   "type": "statement",
+   "kicker": "Not all water is equal",
+   "headline": "The Dead Sea is close to *10x* saltier",
+   "narration": "And some places are saltier than others. In lakes with no outlet, like the Dead Sea, water only escapes by evaporating. The result is water close to ten times saltier than the ocean.",
+   "bg": {
+    "photo": "photos/iss073e0425936.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "statement",
+   "kicker": "In one sentence",
+   "headline": "Rivers bring salt in. *Only water* gets out.",
+   "narration": "So, in one sentence: rivers and undersea vents carry salt into the ocean, but only fresh water can leave by evaporation, so the salt stays and builds up.",
+   "bg": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "outro",
+   "kicker": "Next in the loop",
+   "headline": "Why does *ice* float?",
+   "narration": "And here's something strange about water. Almost every solid sinks in its own liquid. Ice floats. Why? That's our next question. Subscribe and join the loop.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA",
+    "dim": 0.4
+   }
+  }
+ ],
+ "short": [
+  {
+   "type": "hook",
+   "headline": "Why is the ocean *salty*?",
+   "kicker": "Rivers are fresh",
+   "narration": "Rivers are fresh water, and they flow into the sea. So why is the ocean salty?",
+   "bg": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA",
+    "dim": 0.4
+   }
+  },
+  {
+   "type": "statement",
+   "narration": "Rain slowly wears down rocks, and rivers carry tiny amounts of dissolved minerals into the sea.",
+   "illus": "cycle",
+   "headline": "Water leaves. *Salt stays.*",
+   "kicker": "Salt's one-way trip"
+  },
+  {
+   "type": "statement",
+   "kicker": "The trap",
+   "headline": "Water leaves. *Salt stays.*",
+   "narration": "The Sun evaporates the water, but the salt can't evaporate. It stays behind, for hundreds of millions of years.",
+   "bg": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  },
+  {
+   "type": "outro",
+   "kicker": "Full video on the channel",
+   "headline": "A layer over *150 m* thick",
+   "narration": "Spread over all the land on Earth, the ocean's salt would make a layer over one hundred and fifty metres thick.",
+   "bg": {
+    "photo": "photos/iss073e0425936.jpg",
+    "credit": "NASA",
+    "dim": 0.45
+   }
+  }
+ ]
 }
