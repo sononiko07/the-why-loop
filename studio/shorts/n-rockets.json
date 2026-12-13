@@ -1,0 +1,12 @@
+{"id":"n-rockets","title":"Rockets don't push against the *air*",
+"lines":[
+{"text":"Rockets don't push against the air.","visual":{"clip":"clips/launch_liftoff.mp4","credit":"NASA"}},
+{"text":"If they did, they couldn't fly in space, where there's almost no air at all.","visual":{"clip":"clips/iss_earth.mp4","credit":"NASA"}},
+{"text":"Instead, they throw mass out of the back, incredibly fast.","visual":{"clip":"clips/launch_ascent.mp4","credit":"NASA"}},
+{"text":"Every action has an equal and opposite reaction.","visual":{"clip":"clips/launch_liftoff.mp4","credit":"NASA"},"big":"Newton"},
+{"text":"Push gas down, and the gas pushes the rocket up.","visual":{"clip":"clips/launch_ascent.mp4","credit":"NASA"}},
+{"text":"It's like sitting on a skateboard and throwing a heavy ball backwards.","visual":{"clip":"clips/earth_orbits.mp4","credit":"NASA"}},
+{"text":"You roll forward, with nothing to push against.","visual":{"clip":"clips/iss_astronaut.mp4","credit":"NASA"}},
+{"text":"That's how spacecraft steer in the vacuum of space too.","visual":{"clip":"clips/iss_worker.mp4","credit":"NASA"}},
+{"text":"So next time you watch a launch, remember:","visual":{"clip":"clips/launch_ascent.mp4","credit":"NASA"}}
+]}
