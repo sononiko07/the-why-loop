@@ -1,0 +1,73 @@
+{
+ "id": "s-ocean",
+ "date": "2026-12-16",
+ "slot": "18:00",
+ "title": "Rivers are fresh. So why is the ocean *salty*?",
+ "yt": "Rivers are fresh. So why is the ocean salty? 🌊 #science",
+ "lines": [
+  {
+   "text": "Rivers are fresh water, and they pour into the ocean every day.",
+   "visual": {
+    "photo": "photos/iss009e15488.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So why is the sea salty?",
+   "visual": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Rain slowly dissolves tiny amounts of minerals out of rocks.",
+   "visual": {
+    "photo": "photos/iss073e0420598.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Rivers carry that salt down to the sea.",
+   "visual": {
+    "illus": "cycle"
+   }
+  },
+  {
+   "text": "Then the Sun evaporates the water, but the salt can't evaporate.",
+   "visual": {
+    "clip": "clips/earth_hurricane.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So it stays behind, for hundreds of millions of years.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Spread over all the land on Earth, that salt would be over one hundred and fifty metres deep.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "150 m"
+  },
+  {
+   "text": "And the Dead Sea is almost ten times saltier than the ocean.",
+   "visual": {
+    "photo": "photos/iss073e0425936.jpg",
+    "credit": "NASA"
+   },
+   "big": "10x"
+  },
+  {
+   "text": "Rivers bring salt in, but only water gets out.",
+   "visual": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

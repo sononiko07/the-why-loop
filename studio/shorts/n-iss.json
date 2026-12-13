@@ -1,0 +1,75 @@
+{
+ "id": "n-iss",
+ "date": "2026-12-18",
+ "slot": "12:00",
+ "title": "Astronauts see *16 sunrises* a day",
+ "yt": "Astronauts see 16 sunrises every day 🌅 #space",
+ "lines": [
+  {
+   "text": "Astronauts on the space station see about sixteen sunrises every day.",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The station circles Earth about every ninety minutes.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   },
+   "big": "90 min"
+  },
+  {
+   "text": "Moving at around twenty-eight thousand kilometres per hour.",
+   "visual": {
+    "clip": "clips/earth_lights.mp4",
+    "credit": "NASA"
+   },
+   "big": "28,000"
+  },
+  {
+   "text": "That's nearly eight kilometres every second.",
+   "visual": {
+    "photo": "photos/iss071e439624.jpg",
+    "credit": "NASA"
+   },
+   "big": "8 km/s"
+  },
+  {
+   "text": "So a sunrise or a sunset comes around every forty-five minutes.",
+   "visual": {
+    "photo": "photos/iss071e439624.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "To stay healthy, the crew follows a schedule set by a clock back on Earth.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "They sleep in tiny cabins, strapped in so they don't float away.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Meanwhile, outside, day and night keep flipping.",
+   "visual": {
+    "clip": "clips/earth_lights.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So the next time you watch a single sunrise, remember:",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

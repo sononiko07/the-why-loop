@@ -1,0 +1,71 @@
+{
+ "id": "s-sky-blue",
+ "date": "2026-12-14",
+ "slot": "18:00",
+ "title": "The sky isn't blue for the reason you *think*",
+ "yt": "The sky isn't blue for the reason you think 🤯 #science",
+ "lines": [
+  {
+   "text": "The sky is not blue because it reflects the ocean.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It's blue even over the middle of a desert.",
+   "visual": {
+    "photo": "photos/iss061e123824.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Sunlight is actually every colour mixed together.",
+   "visual": {
+    "illus": "prism"
+   }
+  },
+  {
+   "text": "When it hits our air, tiny molecules bounce it around.",
+   "visual": {
+    "illus": "scatter"
+   }
+  },
+  {
+   "text": "But they bounce blue light about five times more than red.",
+   "visual": {
+    "photo": "photos/iss067e141216.jpg",
+    "credit": "NASA"
+   },
+   "big": "5x"
+  },
+  {
+   "text": "So blue light reaches your eyes from every direction.",
+   "visual": {
+    "photo": "photos/iss067e141216.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "At sunset, the light crosses so much air that the blue gets scattered away.",
+   "visual": {
+    "photo": "photos/sts052-15-007.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Leaving only the reds and oranges.",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time someone tells you it's the ocean, remember:",
+   "visual": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

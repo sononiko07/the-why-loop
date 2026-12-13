@@ -1,0 +1,72 @@
+{
+ "id": "s-ice",
+ "date": "2026-12-17",
+ "slot": "18:00",
+ "title": "Ice *shouldn't* float",
+ "yt": "Ice shouldn't float. Here's why it does 🧊 #science",
+ "lines": [
+  {
+   "text": "Almost every solid sinks in its own liquid.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "But ice floats. Here's why.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001527.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "When water freezes, it expands by about nine percent.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000909.jpg",
+    "credit": "NASA"
+   },
+   "big": "+9%"
+  },
+  {
+   "text": "Its molecules lock into an open pattern of hexagons.",
+   "visual": {
+    "illus": "lattice"
+   }
+  },
+  {
+   "text": "Full of empty space, so ice is lighter than water.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "That's why about ninety percent of an iceberg hides underwater.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA"
+   },
+   "big": "90%"
+  },
+  {
+   "text": "And why lakes freeze from the top down.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001527.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The ice works like a lid, keeping the water below liquid for fish.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000909.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "If ice sank, lakes could freeze solid, because",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001605.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

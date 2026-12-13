@@ -1,0 +1,74 @@
+{
+ "id": "n-footprints",
+ "date": "2026-12-19",
+ "slot": "12:00",
+ "title": "Footprints on the Moon could last *millions* of years",
+ "yt": "Footprints on the Moon could last millions of years 👣 #space",
+ "lines": [
+  {
+   "text": "The footprints on the Moon could last for millions of years.",
+   "visual": {
+    "photo": "photos/6901250.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "This is Buzz Aldrin's bootprint, from nineteen sixty-nine.",
+   "visual": {
+    "photo": "photos/6901250.jpg",
+    "credit": "NASA"
+   },
+   "big": "1969"
+  },
+  {
+   "text": "On Earth, wind and rain would erase it in days.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "But the Moon has almost no air. No wind, no rain.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Nothing blows the dust away.",
+   "visual": {
+    "photo": "photos/KSC-AS-11-40-5902.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The only threat is tiny meteorites, and they work incredibly slowly.",
+   "visual": {
+    "photo": "photos/6901250.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Twelve astronauts walked on the Moon, between nineteen sixty-nine and nineteen seventy-two.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   },
+   "big": "12"
+  },
+  {
+   "text": "And their footprints are most likely still there right now.",
+   "visual": {
+    "photo": "photos/KSC-AS-11-40-5902.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Which means, long after we're gone,",
+   "visual": {
+    "photo": "photos/6901250.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

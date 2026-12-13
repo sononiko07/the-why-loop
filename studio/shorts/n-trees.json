@@ -1,0 +1,74 @@
+{
+ "id": "n-trees",
+ "date": "2026-12-17",
+ "slot": "12:00",
+ "title": "Earth has more *trees* than our galaxy has stars",
+ "yt": "Earth has more TREES than the Milky Way has stars 🌳 #science",
+ "lines": [
+  {
+   "text": "There are more trees on Earth than stars in the Milky Way.",
+   "visual": {
+    "photo": "photos/iss009e15488.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Scientists estimate there are about three trillion trees.",
+   "visual": {
+    "photo": "photos/iss073e0420598.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Our galaxy has somewhere between one hundred and four hundred billion stars.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "So Earth wins, by a lot.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "That's almost four hundred trees for every person alive.",
+   "visual": {
+    "photo": "photos/iss009e15488.jpg",
+    "credit": "NASA"
+   },
+   "big": "~400"
+  },
+  {
+   "text": "But humans have cut down nearly half of all trees since farming began.",
+   "visual": {
+    "photo": "photos/iss073e0420598.jpg",
+    "credit": "NASA"
+   },
+   "big": "~46%"
+  },
+  {
+   "text": "And around fifteen billion more are cut down every year.",
+   "visual": {
+    "clip": "clips/earth_hurricane.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Satellites now help scientists measure forests from orbit.",
+   "visual": {
+    "clip": "clips/earth_orbits.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you look up at the night sky, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "s-microwave",
+ "date": "2026-12-18",
+ "slot": "18:00",
+ "title": "Your microwave makes water *dance*",
+ "yt": "Your microwave spins water 2.45 billion times a second ⚡ #science",
+ "lines": [
+  {
+   "text": "Your microwave shakes water molecules billions of times a second.",
+   "visual": {
+    "illus": "dipoles"
+   }
+  },
+  {
+   "text": "Each water molecule has a slightly negative end and a slightly positive end.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "The oven fills with a field that flips two point four five billion times a second.",
+   "visual": {
+    "illus": "dipoles"
+   },
+   "big": "2.45 GHz"
+  },
+  {
+   "text": "The molecules twist to follow it, again and again.",
+   "visual": {
+    "illus": "dipoles"
+   }
+  },
+  {
+   "text": "They bump into their neighbours, and all that motion becomes heat.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "And no, it doesn't cook from the inside out.",
+   "visual": {
+    "illus": "dipoles"
+   },
+   "big": "MYTH"
+  },
+  {
+   "text": "The outer layers heat first, then the heat spreads inward.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "Frozen food heats badly, because ice locks the molecules in place.",
+   "visual": {
+    "illus": "lattice"
+   }
+  },
+  {
+   "text": "So every time you heat up leftovers, remember:",
+   "visual": {
+    "illus": "dipoles"
+   }
+  }
+ ]
+}

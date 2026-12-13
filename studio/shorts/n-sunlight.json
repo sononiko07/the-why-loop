@@ -1,0 +1,74 @@
+{
+ "id": "n-sunlight",
+ "date": "2026-12-20",
+ "slot": "12:00",
+ "title": "You see the Sun *8 minutes* in the past",
+ "yt": "You always see the Sun 8 minutes in the past ⏳ #space",
+ "lines": [
+  {
+   "text": "Every time you see the Sun, you're looking eight minutes into the past.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "8 min"
+  },
+  {
+   "text": "Light is the fastest thing there is, about three hundred thousand kilometres per second.",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "But the Sun is about one hundred and fifty million kilometres away.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "150M km"
+  },
+  {
+   "text": "So its light needs about eight minutes and twenty seconds to reach you.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "If the Sun vanished right now, it would keep shining in your sky for eight more minutes.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Starlight is even older.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Some stars you see at night sent their light thousands of years ago.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Look up, and you're looking back in time.",
+   "visual": {
+    "photo": "photos/iss067e141216.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Which means, right now,",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

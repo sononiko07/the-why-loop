@@ -1,0 +1,72 @@
+{
+ "id": "s-sun-hot",
+ "title": "The Sun's *outside* is hotter than its surface",
+ "lines": [
+  {
+   "text": "The Sun's atmosphere is hotter than its surface.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "And scientists still aren't sure why.",
+   "visual": {
+    "clip": "clips/sun_loops.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Its core is about fifteen million degrees.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "15M \u00b0C"
+  },
+  {
+   "text": "The surface cools to around five thousand five hundred.",
+   "visual": {
+    "clip": "clips/sun_closeup.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "5,500\u00b0C"
+  },
+  {
+   "text": "But the thin corona above it?",
+   "visual": {
+    "clip": "clips/sun_prom.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Over a million degrees.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "1M+ \u00b0C"
+  },
+  {
+   "text": "Like walking away from a campfire, and getting hotter.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "NASA sent the Parker Solar Probe flying through it to find out.",
+   "visual": {
+    "photo": "photos/AFRC2017-0233-009.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you feel the sunshine, remember:",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

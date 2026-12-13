@@ -1,0 +1,72 @@
+{
+ "id": "s-atoms",
+ "date": "2026-12-20",
+ "slot": "18:00",
+ "title": "You are made of *7 octillion* atoms",
+ "yt": "You are made of 7 octillion atoms ✨ #science",
+ "lines": [
+  {
+   "text": "You are made of about seven octillion atoms.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "That's a seven followed by twenty-seven zeros.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble"
+   },
+   "big": "27 zeros"
+  },
+  {
+   "text": "Counting them one per second would take sixteen billion times the age of the universe.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "About six in every ten of them are hydrogen.",
+   "visual": {
+    "illus": "composition"
+   }
+  },
+  {
+   "text": "And that hydrogen was made just after the Big Bang.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "The carbon and oxygen in you were forged inside ancient stars.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Then scattered across space when those stars died.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "You're not just in the universe. You're made of it.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Which means, right now,",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

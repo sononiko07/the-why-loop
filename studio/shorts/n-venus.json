@@ -1,0 +1,75 @@
+{
+ "id": "n-venus",
+ "date": "2026-12-14",
+ "slot": "12:00",
+ "title": "A day on Venus is longer than its *year*",
+ "yt": "A day on Venus is longer than its year 🪐 #space",
+ "lines": [
+  {
+   "text": "A day on Venus is longer than its year.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Venus spins incredibly slowly.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "One full turn takes two hundred and forty-three Earth days.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "243 days"
+  },
+  {
+   "text": "But one trip around the Sun takes only two hundred and twenty-five.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "225 days"
+  },
+  {
+   "text": "And it spins backwards, compared to most planets.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "So on Venus, the Sun rises in the west and sets in the east.",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It's also the hottest planet, around four hundred and sixty-five degrees Celsius.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "465°C"
+  },
+  {
+   "text": "Hot enough to melt lead.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "So if you ever moved there, remember:",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  }
+ ]
+}

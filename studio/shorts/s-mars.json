@@ -1,0 +1,72 @@
+{
+ "id": "s-mars",
+ "date": "2026-12-15",
+ "slot": "18:00",
+ "title": "Mars has *blue* sunsets",
+ "yt": "Mars has BLUE sunsets. Here's why 🔴🔵 #space",
+ "lines": [
+  {
+   "text": "On Mars, sunsets are blue.",
+   "visual": {
+    "photo": "photos/PIA07997.jpg",
+    "credit": "NASA/JPL/Texas A&M/Cornell"
+   }
+  },
+  {
+   "text": "And the daytime sky? Orange.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "It's the exact opposite of Earth.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Mars has almost no air, but its sky is full of fine red dust.",
+   "visual": {
+    "photo": "photos/PIA02000.jpg",
+    "credit": "NASA/JPL/MSSS"
+   }
+  },
+  {
+   "text": "That dust is basically rust.",
+   "visual": {
+    "photo": "photos/PIA02000.jpg",
+    "credit": "NASA/JPL/MSSS"
+   },
+   "big": "RUST"
+  },
+  {
+   "text": "It spreads orange light across the whole sky.",
+   "visual": {
+    "illus": "marsdust"
+   }
+  },
+  {
+   "text": "But it pushes blue light forward, along the Sun's path.",
+   "visual": {
+    "photo": "photos/PIA19400.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "NASA rovers have photographed it many times.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "So if you ever watch the Sun go down there, remember:",
+   "visual": {
+    "photo": "photos/PIA07997.jpg",
+    "credit": "NASA/JPL/Texas A&M/Cornell"
+   }
+  }
+ ]
+}

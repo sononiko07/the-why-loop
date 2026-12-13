@@ -1,0 +1,75 @@
+{
+ "id": "n-sun-size",
+ "date": "2026-12-15",
+ "slot": "12:00",
+ "title": "1.3 million Earths fit inside the *Sun*",
+ "yt": "1.3 million Earths fit inside the Sun ☀️ #space",
+ "lines": [
+  {
+   "text": "You could fit about one point three million Earths inside the Sun.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "1.3M"
+  },
+  {
+   "text": "It's about one hundred and nine times wider than our planet.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "109x"
+  },
+  {
+   "text": "And it holds over ninety-nine point eight percent of all the mass in the solar system.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "99.8%"
+  },
+  {
+   "text": "Every planet, moon and asteroid is basically the leftovers.",
+   "visual": {
+    "photo": "photos/PIA02000.jpg",
+    "credit": "NASA/JPL/MSSS"
+   }
+  },
+  {
+   "text": "Its light takes about eight minutes to reach us.",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So you always see the Sun as it was eight minutes ago.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "And yet, it's a pretty average star.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e000842.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "The biggest known stars could hold billions of Suns.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e002074.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Which makes it even crazier that",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "n-astronaut",
+ "date": "2026-12-16",
+ "slot": "12:00",
+ "title": "Astronauts get *taller* in space",
+ "yt": "Astronauts get TALLER in space 🧑‍🚀 #space",
+ "lines": [
+  {
+   "text": "Astronauts grow taller in space.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Up to about three percent of their height.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   },
+   "big": "+3%"
+  },
+  {
+   "text": "On Earth, gravity squeezes your spine all day long.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "In orbit, the discs between the vertebrae relax and expand.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "That can add up to about five centimetres.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   },
+   "big": "+5 cm"
+  },
+  {
+   "text": "But it doesn't last.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Back on Earth, gravity squeezes them back to their normal height.",
+   "visual": {
+    "photo": "photos/iss071e449837.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And many get back pain while their spine readjusts.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So the next time you feel short, remember:",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "s-gps",
+ "date": "2026-12-19",
+ "slot": "18:00",
+ "title": "GPS only works because *Einstein* was right",
+ "yt": "GPS only works because Einstein was right 🛰️ #science",
+ "lines": [
+  {
+   "text": "GPS only works because Einstein was right.",
+   "visual": {
+    "clip": "clips/earth_orbits.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "About thirty GPS satellites circle Earth, twenty thousand kilometres up.",
+   "visual": {
+    "illus": "orbits"
+   }
+  },
+  {
+   "text": "Each one carries atomic clocks and broadcasts the exact time.",
+   "visual": {
+    "photo": "photos/PIA24573.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Your phone measures how long each signal takes to arrive.",
+   "visual": {
+    "illus": "trilat"
+   }
+  },
+  {
+   "text": "And turns those tiny delays into your exact position.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001586.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "But up there, time runs faster.",
+   "visual": {
+    "illus": "clocks"
+   }
+  },
+  {
+   "text": "Satellite clocks gain about thirty-eight microseconds every day.",
+   "visual": {
+    "illus": "clocks"
+   },
+   "big": "+38 µs"
+  },
+  {
+   "text": "Without correcting for it, GPS would drift by kilometres every day.",
+   "visual": {
+    "clip": "clips/earth_lights.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So the blue dot on your map is proof that",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}
