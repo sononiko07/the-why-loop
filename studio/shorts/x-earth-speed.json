@@ -1,0 +1,75 @@
+{
+ "id": "x-earth-speed",
+ "date": "2026-12-18",
+ "slot": "19:00",
+ "title": "You're moving at *107,000 km/h* right now",
+ "yt": "You're moving at 107,000 km/h right now 🌍 #space",
+ "lines": [
+  {
+   "text": "Sitting still? You're actually flying through space.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Earth spins at about one thousand six hundred and seventy kilometres per hour at the equator.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   },
+   "big": "1,670 km/h"
+  },
+  {
+   "text": "Faster than a passenger jet.",
+   "visual": {
+    "clip": "clips/earth_lights.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And it races around the Sun at about one hundred and seven thousand kilometres per hour.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "107,000 km/h"
+  },
+  {
+   "text": "That's about thirty kilometres every single second.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "30 km/s"
+  },
+  {
+   "text": "So why don't you feel any of it?",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Because the speed is smooth and steady, and you only feel changes in speed.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Like a calm flight, where a drink sits still on the tray.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So the next time you sit down to relax, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

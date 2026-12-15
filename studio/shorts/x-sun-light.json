@@ -1,0 +1,72 @@
+{
+ "id": "x-sun-light",
+ "date": "2026-12-20",
+ "slot": "19:00",
+ "title": "Sunlight is *thousands of years* old",
+ "yt": "The sunlight on your skin is thousands of years old ☀️ #space",
+ "lines": [
+  {
+   "text": "The light hitting your skin started its journey thousands of years ago.",
+   "visual": {
+    "clip": "clips/sun_closeup.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "It's made by fusion, deep in the Sun's core.",
+   "visual": {
+    "illus": "sunlayers"
+   }
+  },
+  {
+   "text": "But the inside of the Sun is so dense that light can't fly straight.",
+   "visual": {
+    "illus": "sunlayers"
+   }
+  },
+  {
+   "text": "It gets absorbed and re-emitted, bouncing in random directions.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Escaping can take tens of thousands of years, possibly over a hundred thousand.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "100,000 yrs"
+  },
+  {
+   "text": "Then, once it reaches the surface, it crosses space to Earth in just eight minutes.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "8 min"
+  },
+  {
+   "text": "A trip older than human history, with a sprint at the very end.",
+   "visual": {
+    "clip": "clips/sun_prom.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Light from the Sun's core today will reach us in the far future.",
+   "visual": {
+    "clip": "clips/sun_loops.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "So next time you're out in the sunshine, remember:",
+   "visual": {
+    "clip": "clips/sun_closeup.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

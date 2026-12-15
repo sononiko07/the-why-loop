@@ -1,0 +1,74 @@
+{
+ "id": "x-sun-mass",
+ "date": "2026-12-16",
+ "slot": "19:00",
+ "title": "The Sun is *99.8%* of the Solar System",
+ "yt": "The Sun is 99.8% of the whole Solar System ☀️ #space",
+ "lines": [
+  {
+   "text": "The Sun is almost the entire Solar System.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Add up every planet, moon, asteroid and comet.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Then weigh it all against the Sun.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "The Sun holds about ninety-nine point eight percent of all the mass.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "99.8%"
+  },
+  {
+   "text": "Jupiter takes most of what's left.",
+   "visual": {
+    "clip": "clips/sun_prom.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "And Earth? A tiny crumb.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "About three hundred and thirty thousand Earths would match the Sun's mass.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "330,000"
+  },
+  {
+   "text": "That's why everything orbits it, and not the other way round.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "So next time you look at a map of the planets, remember:",
+   "visual": {
+    "clip": "clips/sun_loops.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

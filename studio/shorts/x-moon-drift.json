@@ -1,0 +1,74 @@
+{
+ "id": "x-moon-drift",
+ "date": "2026-12-17",
+ "slot": "19:00",
+ "title": "The Moon is *escaping* from Earth",
+ "yt": "The Moon is slowly escaping from Earth 🌕 #space",
+ "lines": [
+  {
+   "text": "The Moon is slowly drifting away from Earth.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "About three point eight centimetres every year.",
+   "visual": {
+    "photo": "photos/KSC-AS-11-40-5902.jpg",
+    "credit": "NASA"
+   },
+   "big": "3.8 cm"
+  },
+  {
+   "text": "Roughly as fast as your fingernails grow.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "We know because Apollo astronauts left mirrors on the surface.",
+   "visual": {
+    "photo": "photos/6901250.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Scientists still fire lasers at them and time the echo.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The cause is the tides: they act like a brake on Earth's spin.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "That energy pushes the Moon into a wider orbit, and makes our days longer.",
+   "visual": {
+    "photo": "photos/KSC-AS-11-40-5902.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Hundreds of millions of years ago, a day lasted only about twenty-two hours.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "22 h"
+  },
+  {
+   "text": "So enjoy every full moon, because",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}
