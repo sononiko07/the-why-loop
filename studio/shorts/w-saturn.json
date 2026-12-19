@@ -1,0 +1,82 @@
+{
+ "id": "w-saturn",
+ "date": "2026-12-22",
+ "slot": "16:00",
+ "title": "Saturn would *float* in water",
+ "yt": "Saturn would FLOAT in a giant bathtub 🪐 #space",
+ "desc": "Saturn is less dense than water: about 0.69 grams per cubic centimetre. In a bathtub big enough, it would float. Source: NASA. Images: NASA/JPL/Space Science Institute. #space #saturn #shorts",
+ "tags": [
+  "saturn",
+  "space facts",
+  "planets",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Saturn is so light for its size that it would float in water.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "It's the second biggest planet, about nine times wider than Earth.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   },
+   "big": "9x"
+  },
+  {
+   "text": "But it's made mostly of hydrogen and helium, the lightest elements there are.",
+   "visual": {
+    "illus": "atom"
+   }
+  },
+  {
+   "text": "On average, Saturn is only about seventy percent as dense as water.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   },
+   "big": "0.69 g/cm³"
+  },
+  {
+   "text": "Water is one gram per cubic centimetre. Saturn, zero point six nine.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So in a bathtub big enough to hold it, Saturn would bob on the surface.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "The tub would need to be wider than a hundred and twenty thousand kilometres.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   },
+   "big": "120,000 km"
+  },
+  {
+   "text": "It's the only planet in our Solar System less dense than water.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "So if you ever find a big enough bath, remember:",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  }
+ ]
+}

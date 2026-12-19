@@ -1,0 +1,82 @@
+{
+ "id": "w-europa",
+ "date": "2026-12-24",
+ "slot": "16:00",
+ "title": "This moon has *more water* than Earth",
+ "yt": "This moon may have more water than Earth 🌊 #space",
+ "desc": "Jupiter's moon Europa likely hides a salty ocean under its ice, with about twice as much water as all of Earth's oceans. Source: NASA. Images: NASA/JPL-Caltech/SETI Institute. #space #europa #shorts",
+ "tags": [
+  "europa",
+  "jupiter moon",
+  "ocean",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This little moon may hold more water than all of Earth's oceans.",
+   "visual": {
+    "photo": "photos/PIA19048.jpg",
+    "credit": "NASA/JPL-Caltech/SETI Institute"
+   }
+  },
+  {
+   "text": "It's Europa, one of Jupiter's moons.",
+   "visual": {
+    "photo": "photos/PIA19048.jpg",
+    "credit": "NASA/JPL-Caltech/SETI Institute"
+   }
+  },
+  {
+   "text": "It's a bit smaller than our own Moon.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Under its icy shell, scientists think there's a deep, salty ocean.",
+   "visual": {
+    "photo": "photos/PIA19048.jpg",
+    "credit": "NASA/JPL-Caltech/SETI Institute"
+   }
+  },
+  {
+   "text": "With about twice as much water as all the oceans on Earth.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "2x"
+  },
+  {
+   "text": "Jupiter's gravity squeezes the moon and keeps that water from freezing.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "Those cracks on the surface may be where water pushed up.",
+   "visual": {
+    "photo": "photos/PIA19048.jpg",
+    "credit": "NASA/JPL-Caltech/SETI Institute"
+   }
+  },
+  {
+   "text": "NASA's Europa Clipper is on its way to study it.",
+   "visual": {
+    "clip": "clips/launch_ascent.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So when you think of oceans, remember:",
+   "visual": {
+    "photo": "photos/PIA19048.jpg",
+    "credit": "NASA/JPL-Caltech/SETI Institute"
+   }
+  }
+ ]
+}

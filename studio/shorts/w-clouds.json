@@ -1,0 +1,81 @@
+{
+ "id": "w-clouds",
+ "date": "2026-12-26",
+ "slot": "16:00",
+ "title": "A cloud weighs about *500 tonnes*",
+ "yt": "A single cloud weighs about 500 tonnes ☁️ #science",
+ "desc": "An average cumulus cloud holds about 500 tonnes of water - about the weight of 100 elephants. Source: USGS Water Science School. Images: NASA. #science #weather #shorts",
+ "tags": [
+  "clouds",
+  "weather",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "A fluffy cloud weighs about five hundred tonnes.",
+   "visual": {
+    "photo": "photos/iss071e378517.jpg",
+    "credit": "NASA"
+   },
+   "big": "500 t"
+  },
+  {
+   "text": "That's roughly the weight of a hundred elephants.",
+   "visual": {
+    "photo": "photos/iss071e378517.jpg",
+    "credit": "NASA"
+   },
+   "big": "x100"
+  },
+  {
+   "text": "A typical cumulus cloud is made of countless tiny water droplets.",
+   "visual": {
+    "photo": "photos/iss071e378517.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Each one is so small and light that rising warm air holds it up.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "Spread over a cloud a kilometre wide, they add up.",
+   "visual": {
+    "photo": "photos/iss071e378517.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The air around the cloud weighs far more, so the cloud floats.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "When droplets merge and grow heavy enough, they fall as rain.",
+   "visual": {
+    "clip": "clips/earth_hurricane.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Storm clouds can hold far more water than that.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you look up at the sky, remember:",
+   "visual": {
+    "photo": "photos/iss071e378517.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

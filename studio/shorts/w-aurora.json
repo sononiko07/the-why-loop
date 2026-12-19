@@ -1,0 +1,81 @@
+{
+ "id": "w-aurora",
+ "date": "2026-12-23",
+ "slot": "16:00",
+ "title": "Auroras are the *Sun* hitting our air",
+ "yt": "This is what auroras look like from space 🌌 #space",
+ "desc": "Auroras happen when particles from the Sun crash into oxygen and nitrogen high in our atmosphere. Source: NASA. Images: NASA. #space #aurora #shorts",
+ "tags": [
+  "aurora",
+  "northern lights",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This is what the northern lights look like from space.",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "They start on the Sun.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "The Sun constantly blows out a stream of charged particles, called the solar wind.",
+   "visual": {
+    "clip": "clips/sun_prom.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Earth's magnetic field steers some of them toward the poles.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "There, they slam into our atmosphere, about one hundred to three hundred kilometres up.",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   },
+   "big": "100-300 km"
+  },
+  {
+   "text": "Oxygen glows green, and sometimes red.",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Nitrogen adds blue and purple.",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Astronauts on the space station often fly right through the glow.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you see the sky dancing, remember:",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

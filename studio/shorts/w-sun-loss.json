@@ -1,0 +1,81 @@
+{
+ "id": "w-sun-loss",
+ "date": "2026-12-24",
+ "slot": "19:00",
+ "title": "The Sun loses *4 million tonnes* every second",
+ "yt": "The Sun loses 4 million tonnes every second ☀️ #space",
+ "desc": "Through nuclear fusion, the Sun turns about 4 million tonnes of matter into energy every second. Source: NASA. Images: NASA/SDO. #space #sun #shorts",
+ "tags": [
+  "sun",
+  "nuclear fusion",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Every second, the Sun loses about four million tonnes of mass.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "4M tonnes"
+  },
+  {
+   "text": "It doesn't fall off. It turns into light.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "In the core, hydrogen atoms fuse into helium.",
+   "visual": {
+    "illus": "sunlayers"
+   }
+  },
+  {
+   "text": "The helium weighs a tiny bit less than the hydrogen that made it.",
+   "visual": {
+    "illus": "atom"
+   }
+  },
+  {
+   "text": "That missing mass becomes energy, as in Einstein's E equals m c squared.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "E = mc²"
+  },
+  {
+   "text": "That's the sunlight warming your face right now.",
+   "visual": {
+    "photo": "photos/iss072e487315.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And it's barely a scratch: the Sun has enough fuel for about five billion more years.",
+   "visual": {
+    "clip": "clips/sun_loops.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "5 bn yrs"
+  },
+  {
+   "text": "Four million tonnes a second, every second, for billions of years.",
+   "visual": {
+    "clip": "clips/sun_closeup.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "So next time you feel the sunshine, remember:",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

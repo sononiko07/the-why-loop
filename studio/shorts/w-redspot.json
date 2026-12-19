@@ -1,0 +1,82 @@
+{
+ "id": "w-redspot",
+ "date": "2026-12-24",
+ "slot": "10:00",
+ "title": "This storm is *bigger than Earth*",
+ "yt": "Jupiter has a storm bigger than Earth 🌪️ #space",
+ "desc": "Jupiter's Great Red Spot is a storm wider than Earth that has been observed for more than 150 years. Source: NASA. Images: NASA/JPL-Caltech/SwRI/MSSS. #space #jupiter #shorts",
+ "tags": [
+  "jupiter",
+  "great red spot",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This storm on Jupiter is wider than the whole Earth.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "It's called the Great Red Spot.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "Astronomers have watched it for more than one hundred and fifty years.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   },
+   "big": "150+ yrs"
+  },
+  {
+   "text": "Its winds can reach over four hundred kilometres per hour.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   },
+   "big": "400+ km/h"
+  },
+  {
+   "text": "Jupiter has no solid ground to slow a storm down.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "So it just keeps spinning.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "But it's slowly shrinking. A century ago, it could fit about three Earths.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "NASA's Juno probe took this close-up.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "So next time you complain about the weather, remember:",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  }
+ ]
+}

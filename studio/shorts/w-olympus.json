@@ -1,0 +1,83 @@
+{
+ "id": "w-olympus",
+ "date": "2026-12-23",
+ "slot": "10:00",
+ "title": "This volcano is *2.5x taller* than Everest",
+ "yt": "Mars has a volcano 2.5x taller than Everest 🌋 #space",
+ "desc": "Olympus Mons on Mars rises about 22 km - roughly two and a half times the height of Mount Everest - and its base is about the size of Arizona. Source: NASA. Images: NASA/JPL. #space #mars #shorts",
+ "tags": [
+  "olympus mons",
+  "mars",
+  "volcano",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The biggest volcano in the Solar System is on Mars.",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "It's called Olympus Mons.",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "It rises about twenty-two kilometres high.",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "22 km"
+  },
+  {
+   "text": "That's about two and a half times taller than Mount Everest.",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "2.5x"
+  },
+  {
+   "text": "And its base is roughly the size of the state of Arizona.",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Mars has weaker gravity and no moving plates, so lava kept piling up in one place.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "For millions of years.",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Standing on its slopes, you might not even see the summit.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "So next time you see a mountain, remember:",
+   "visual": {
+    "photo": "photos/PIA02982.jpg",
+    "credit": "NASA/JPL"
+   }
+  }
+ ]
+}

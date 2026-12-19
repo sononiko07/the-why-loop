@@ -1,0 +1,83 @@
+{
+ "id": "w-phobos",
+ "date": "2026-12-25",
+ "slot": "19:00",
+ "title": "This moon is *falling* into Mars",
+ "yt": "This moon is slowly falling into Mars 💥 #space",
+ "desc": "Mars' moon Phobos is spiralling inward by about 2 metres per century and could break apart into a ring in tens of millions of years. Source: NASA. Images: NASA/JPL-Caltech/University of Arizona. #space #mars #shorts",
+ "tags": [
+  "phobos",
+  "mars moon",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This moon is slowly falling toward Mars.",
+   "visual": {
+    "photo": "photos/PIA10368.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona"
+   }
+  },
+  {
+   "text": "It's Phobos, the bigger of Mars' two moons.",
+   "visual": {
+    "photo": "photos/PIA10368.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona"
+   }
+  },
+  {
+   "text": "It's only about twenty-seven kilometres across, and shaped like a potato.",
+   "visual": {
+    "photo": "photos/PIA10368.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona"
+   },
+   "big": "27 km"
+  },
+  {
+   "text": "It orbits so close that it circles Mars three times a day.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   },
+   "big": "3x/day"
+  },
+  {
+   "text": "Mars' gravity is pulling it closer by about two metres every century.",
+   "visual": {
+    "photo": "photos/PIA10368.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona"
+   },
+   "big": "2 m"
+  },
+  {
+   "text": "In some tens of millions of years, it could get torn apart.",
+   "visual": {
+    "photo": "photos/PIA10368.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona"
+   }
+  },
+  {
+   "text": "And the pieces might form a ring around Mars.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "Like a smaller version of Saturn's rings.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "So next time you look at Mars, remember:",
+   "visual": {
+    "photo": "photos/PIA10368.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona"
+   }
+  }
+ ]
+}

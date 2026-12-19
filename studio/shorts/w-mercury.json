@@ -1,0 +1,85 @@
+{
+ "id": "w-mercury",
+ "date": "2026-12-26",
+ "slot": "10:00",
+ "title": "On Mercury, a day lasts *two years*",
+ "yt": "On Mercury, one day lasts two years ☀️ #space",
+ "desc": "On Mercury, one full day from sunrise to sunrise lasts about 176 Earth days, while a year lasts only 88. Source: NASA. Images: NASA/JHUAPL/Carnegie Institution. #space #mercury #shorts",
+ "tags": [
+  "mercury",
+  "planets",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "On Mercury, one day lasts two years.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   }
+  },
+  {
+   "text": "Mercury races around the Sun in just eighty-eight Earth days.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "88 days"
+  },
+  {
+   "text": "That's its year.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   }
+  },
+  {
+   "text": "But it spins very slowly.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   }
+  },
+  {
+   "text": "From one sunrise to the next takes about one hundred and seventy-six Earth days.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   },
+   "big": "176 days"
+  },
+  {
+   "text": "So a single day lasts two full Mercury years.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   },
+   "big": "2 years"
+  },
+  {
+   "text": "Daytime reaches about four hundred and thirty degrees Celsius.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "430°C"
+  },
+  {
+   "text": "And at night it drops to about minus one hundred and eighty.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   },
+   "big": "-180°C"
+  },
+  {
+   "text": "So if you ever plan a weekend there, remember:",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   }
+  }
+ ]
+}

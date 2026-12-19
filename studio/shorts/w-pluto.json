@@ -1,0 +1,84 @@
+{
+ "id": "w-pluto",
+ "date": "2026-12-23",
+ "slot": "19:00",
+ "title": "Pluto hasn't finished *one orbit* since we found it",
+ "yt": "Pluto hasn't finished one orbit since we discovered it 🪐 #space",
+ "desc": "Pluto takes about 248 Earth years to orbit the Sun. It was discovered in 1930, so it won't complete its first orbit since discovery until about 2178. Source: NASA. Images: NASA/Johns Hopkins APL/SwRI. #space #pluto #shorts",
+ "tags": [
+  "pluto",
+  "new horizons",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Since we discovered Pluto, it hasn't finished a single trip around the Sun.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   }
+  },
+  {
+   "text": "Pluto was found in nineteen thirty.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   },
+   "big": "1930"
+  },
+  {
+   "text": "But one Pluto year lasts about two hundred and forty-eight Earth years.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   },
+   "big": "248 yrs"
+  },
+  {
+   "text": "It orbits so far away that sunlight takes over five hours to reach it.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "5+ h"
+  },
+  {
+   "text": "It will only complete its first orbit since discovery around the year twenty-one seventy-eight.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   },
+   "big": "2178"
+  },
+  {
+   "text": "In twenty fifteen, the New Horizons probe flew past and took this photo.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   }
+  },
+  {
+   "text": "That bright heart shape is a giant plain of nitrogen ice.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   }
+  },
+  {
+   "text": "Nobody alive today will see Pluto finish that lap.",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   }
+  },
+  {
+   "text": "So if anyone asks how long a year is, remember:",
+   "visual": {
+    "photo": "photos/PIA19952.jpg",
+    "credit": "NASA/JHUAPL/SwRI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "w-io",
+ "date": "2026-12-25",
+ "slot": "16:00",
+ "title": "This moon has *400 volcanoes*",
+ "yt": "This moon has about 400 active volcanoes 🌋 #space",
+ "desc": "Jupiter's moon Io is the most volcanically active world in the Solar System, with roughly 400 active volcanoes. Source: NASA. Images: NASA/JPL/University of Arizona. #space #io #shorts",
+ "tags": [
+  "io",
+  "jupiter moon",
+  "volcanoes",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This moon is the most volcanic place in the Solar System.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  },
+  {
+   "text": "It's Io, one of Jupiter's moons.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  },
+  {
+   "text": "It has around four hundred active volcanoes.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   },
+   "big": "400"
+  },
+  {
+   "text": "Some throw lava fountains hundreds of kilometres into space.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  },
+  {
+   "text": "Jupiter's huge gravity keeps squeezing and stretching it as it orbits.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "Like bending a paperclip back and forth until it gets hot.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  },
+  {
+   "text": "That heat melts rock deep inside.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  },
+  {
+   "text": "Those yellow and orange colours are sulphur from the eruptions.",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  },
+  {
+   "text": "So next time you think Earth is restless, remember:",
+   "visual": {
+    "photo": "photos/PIA01081.jpg",
+    "credit": "NASA/JPL/University of Arizona"
+   }
+  }
+ ]
+}

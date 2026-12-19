@@ -1,0 +1,81 @@
+{
+ "id": "w-neutron",
+ "date": "2026-12-22",
+ "slot": "10:00",
+ "title": "A sugar cube of this weighs a *billion tonnes*",
+ "yt": "A sugar cube of this star weighs a billion tonnes 🤯 #space",
+ "desc": "A sugar-cube-sized piece of a neutron star would weigh about a billion tonnes on Earth. Source: NASA. Images: NASA/JPL-Caltech, NASA/SDO. #space #neutronstar #shorts",
+ "tags": [
+  "neutron star",
+  "space facts",
+  "astronomy",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "A piece of this star the size of a sugar cube would weigh about a billion tonnes.",
+   "visual": {
+    "photo": "photos/pulsar.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "1 bn tonnes"
+  },
+  {
+   "text": "It's called a neutron star.",
+   "visual": {
+    "photo": "photos/pulsar.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It's what's left when a giant star explodes.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "The core collapses, squeezing more than the mass of our Sun into a ball about twenty kilometres wide.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "20 km"
+  },
+  {
+   "text": "That's roughly the size of a city.",
+   "visual": {
+    "clip": "clips/earth_lights.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Atoms get crushed so hard that their electrons and protons merge into neutrons.",
+   "visual": {
+    "illus": "atom"
+   }
+  },
+  {
+   "text": "Some of them spin hundreds of times every second.",
+   "visual": {
+    "photo": "photos/pulsar.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Sweeping beams of radiation across space like a lighthouse.",
+   "visual": {
+    "photo": "photos/pulsar.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "So next time you pick up a sugar cube, remember:",
+   "visual": {
+    "photo": "photos/pulsar.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  }
+ ]
+}

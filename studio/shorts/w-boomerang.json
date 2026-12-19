@@ -1,0 +1,82 @@
+{
+ "id": "w-boomerang",
+ "date": "2026-12-25",
+ "slot": "10:00",
+ "title": "The *coldest* place in the universe",
+ "yt": "The coldest known place in the universe 🥶 #space",
+ "desc": "The Boomerang Nebula is about -272 °C, just one degree above absolute zero and colder than the background of space. Source: NASA/ESA. Images: NASA/ESA/STScI, NRAO/AUI/NSF. #space #nebula #shorts",
+ "tags": [
+  "boomerang nebula",
+  "coldest place",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This cloud of gas is the coldest place we know of in the universe.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   }
+  },
+  {
+   "text": "It's called the Boomerang Nebula.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   }
+  },
+  {
+   "text": "Its temperature is about minus two hundred and seventy-two degrees Celsius.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   },
+   "big": "-272°C"
+  },
+  {
+   "text": "Just one degree above absolute zero, the coldest anything can be.",
+   "visual": {
+    "illus": "atom"
+   },
+   "big": "1 K"
+  },
+  {
+   "text": "That's even colder than the empty space around it.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   }
+  },
+  {
+   "text": "A dying star is blasting out gas at high speed.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   }
+  },
+  {
+   "text": "As the gas expands, it cools down, like spray from a can.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   }
+  },
+  {
+   "text": "It's about five thousand light-years away from us.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   },
+   "big": "5,000 ly"
+  },
+  {
+   "text": "So next time you think it's cold outside, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001361.jpg",
+    "credit": "NASA/ESA/NRAO"
+   }
+  }
+ ]
+}

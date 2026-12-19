@@ -1,0 +1,80 @@
+{
+ "id": "w-silent",
+ "date": "2026-12-26",
+ "slot": "19:00",
+ "title": "Space is completely *silent*",
+ "yt": "In space, no one can hear an explosion 🔇 #space",
+ "desc": "Sound needs a medium like air or water to travel. Space is almost empty, so sound waves can't travel through it. Source: NASA. Images: NASA, NASA/SDO. #space #science #shorts",
+ "tags": [
+  "space",
+  "sound",
+  "physics",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "If a star exploded nearby, you wouldn't hear a thing.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Sound is a vibration that travels by making air molecules bump into each other.",
+   "visual": {
+    "illus": "molecules"
+   }
+  },
+  {
+   "text": "Space is almost completely empty, with nothing to carry the vibration.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So the biggest explosions in the universe make no sound at all.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Astronauts on a spacewalk talk to each other by radio.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Radio is light, not sound, so it can cross empty space.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Inside the space station, it's noisy, because it's full of air.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Fans and pumps run all the time.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time a movie shows a loud space battle, remember:",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

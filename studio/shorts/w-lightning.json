@@ -1,0 +1,84 @@
+{
+ "id": "w-lightning",
+ "date": "2026-12-22",
+ "slot": "19:00",
+ "title": "Lightning is *5x hotter* than the Sun",
+ "yt": "Lightning is 5 times hotter than the Sun's surface ⚡ #science",
+ "desc": "A lightning bolt can heat the air to about 30,000 °C - roughly five times hotter than the surface of the Sun. Source: U.S. National Weather Service. Images: NASA. #science #lightning #shorts",
+ "tags": [
+  "lightning",
+  "weather",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "A bolt of lightning is about five times hotter than the surface of the Sun.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   },
+   "big": "5x"
+  },
+  {
+   "text": "For a split second, it heats the air to around thirty thousand degrees Celsius.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   },
+   "big": "30,000°C"
+  },
+  {
+   "text": "The Sun's surface is about five thousand five hundred.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "5,500°C"
+  },
+  {
+   "text": "That sudden heat makes the air expand explosively.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And that shock wave is the thunder you hear.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Earth gets hit by lightning about forty to fifty times every second.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "~45/s"
+  },
+  {
+   "text": "Astronauts on the space station can watch storms flash below them.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "All from a spark that lasts a fraction of a second.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you hear thunder, remember:",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}
