@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { calcEpisode, Episode } from "./Episode";
 import { Thumbnail } from "./Thumbnail";
 import { calcShortV3, ShortV3 } from "./ShortV3";
+import { ShortV4 } from "./ShortV4";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -29,6 +30,16 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="ShortV3"
         component={ShortV3}
+        durationInFrames={300}
+        fps={30}
+        width={1080}
+        height={1920}
+        calculateMetadata={calcShortV3}
+        defaultProps={{ title: "", lines: [] }}
+      />
+      <Composition
+        id="ShortV4"
+        component={ShortV4}
         durationInFrames={300}
         fps={30}
         width={1080}

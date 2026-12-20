@@ -11,6 +11,7 @@ FPS = 30
 src = sys.argv[1]
 voice = sys.argv[2] if len(sys.argv) > 2 else "af_heart"
 speed = float(sys.argv[3]) if len(sys.argv) > 3 else 1.15
+PAD = int(sys.argv[4]) if len(sys.argv) > 4 else 3
 sh = json.load(open(src))
 k = None
 outdir = os.path.join(ROOT, "public", "audio", "shorts", sh["id"])
@@ -28,7 +29,7 @@ for i, l in enumerate(sh["lines"]):
         s, sr = k.create(l["text"], voice=voice, speed=speed, lang="en-us")
         sf.write(full, s, sr); open(full + ".txt", "w").write(key)
         af = math.ceil(len(s) / sr * FPS)
-    lines.append({**l, "audio": rel, "audioFrames": af, "frames": af + 3})
+    lines.append({**l, "audio": rel, "audioFrames": af, "frames": af + PAD})
 total = sum(x["frames"] for x in lines) / FPS
 mrel = f"music/short-{sh['id']}.wav"
 subprocess.run(["python3", "-I", os.path.join(ROOT, "tools", "music.py"), str(total), os.path.join(ROOT, "public", mrel), str(len(sh["id"]))], check=True, capture_output=True)
