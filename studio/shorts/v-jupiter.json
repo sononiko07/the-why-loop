@@ -1,0 +1,82 @@
+{
+ "id": "v-jupiter",
+ "date": "2026-12-28",
+ "slot": "10:00",
+ "title": "1,300 Earths fit inside *Jupiter*",
+ "yt": "About 1,300 Earths could fit inside Jupiter 🪐 #space",
+ "desc": "Jupiter is so big that about 1,300 Earths could fit inside it, and it has more than twice the mass of all the other planets combined. Source: NASA. Images: NASA/JPL-Caltech/SwRI/MSSS. #space #jupiter #shorts",
+ "tags": [
+  "jupiter",
+  "planets",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "You could fit about one thousand three hundred Earths inside Jupiter.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   },
+   "big": "1,300"
+  },
+  {
+   "text": "It's about eleven times wider than our planet.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   },
+   "big": "11x"
+  },
+  {
+   "text": "And it has more than twice the mass of all the other planets combined.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "But it has no solid surface to stand on.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "It's mostly hydrogen and helium, getting denser and hotter as you sink.",
+   "visual": {
+    "illus": "atom"
+   }
+  },
+  {
+   "text": "A day there lasts less than ten hours.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   },
+   "big": "~10 h"
+  },
+  {
+   "text": "It spins so fast that it bulges at the equator.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "And it has around a hundred known moons.",
+   "visual": {
+    "photo": "photos/PIA19048.jpg",
+    "credit": "NASA/JPL-Caltech/SETI Institute"
+   }
+  },
+  {
+   "text": "So next time you think Earth is big, remember:",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "v-meteors",
+ "date": "2027-01-03",
+ "slot": "16:00",
+ "title": "Shooting stars are *the size of sand*",
+ "yt": "Most shooting stars are the size of a grain of sand 🌠 #space",
+ "desc": "Most meteors are caused by bits of space dust no bigger than a grain of sand, burning up as they hit the atmosphere at tens of kilometres per second. Source: NASA. Images: NASA/Bill Ingalls. #space #meteor #shorts",
+ "tags": [
+  "meteors",
+  "shooting stars",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Most shooting stars are smaller than a grain of sand.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  },
+  {
+   "text": "They aren't stars at all.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  },
+  {
+   "text": "They're tiny bits of space dust hitting our atmosphere.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "At speeds of up to seventy kilometres per second.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   },
+   "big": "70 km/s"
+  },
+  {
+   "text": "They squeeze the air in front of them so hard that it glows white hot.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Most burn up about a hundred kilometres above the ground.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   },
+   "big": "~100 km"
+  },
+  {
+   "text": "Meteor showers happen when Earth crosses the dusty trail of a comet.",
+   "visual": {
+    "photo": "photos/PIA17485.jpg",
+    "credit": "NASA/ESA/Giotto"
+   }
+  },
+  {
+   "text": "Like the Perseids every August.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  },
+  {
+   "text": "So next time you make a wish on a shooting star, remember:",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  }
+ ]
+}

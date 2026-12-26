@@ -1,0 +1,81 @@
+{
+ "id": "v-sun-age",
+ "date": "2027-01-04",
+ "slot": "10:00",
+ "title": "The Sun is *halfway* through its life",
+ "yt": "The Sun is about halfway through its life ☀️ #space",
+ "desc": "The Sun is about 4.6 billion years old and roughly halfway through its life. In about 5 billion years it will swell into a red giant. Source: NASA. Images: NASA/SDO. #space #sun #shorts",
+ "tags": [
+  "sun",
+  "stars",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The Sun is already about halfway through its life.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "It's around four point six billion years old.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "4.6 bn yrs"
+  },
+  {
+   "text": "It has enough hydrogen fuel left for about five billion more.",
+   "visual": {
+    "illus": "sunlayers"
+   },
+   "big": "5 bn yrs"
+  },
+  {
+   "text": "Then it will swell into a red giant, hundreds of times wider.",
+   "visual": {
+    "clip": "clips/sun_eruption.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "It may grow big enough to swallow Mercury and Venus.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   }
+  },
+  {
+   "text": "Then it will shed its outer layers and shrink into a white dwarf.",
+   "visual": {
+    "clip": "clips/sun_loops.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "A hot, dense ball about the size of Earth.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It won't explode. It's not big enough for that.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "So next time you watch a sunrise, remember:",
+   "visual": {
+    "clip": "clips/sun_closeup.mp4",
+    "credit": "NASA/SDO"
+   }
+  }
+ ]
+}

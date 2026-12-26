@@ -1,0 +1,82 @@
+{
+ "id": "v-iss-visible",
+ "date": "2026-12-31",
+ "slot": "19:00",
+ "title": "You can see the space station *with your eyes*",
+ "yt": "You can see the space station without a telescope 🛰️ #space",
+ "desc": "The International Space Station is often the third brightest object in the night sky, after the Moon and Venus. NASA's Spot the Station tells you when it passes. Source: NASA. Images: NASA. #space #iss #shorts",
+ "tags": [
+  "iss",
+  "space station",
+  "stargazing",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "You can see the space station with your own eyes. No telescope needed.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It's often the third brightest thing in the night sky.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   },
+   "big": "#3"
+  },
+  {
+   "text": "Only the Moon and Venus outshine it.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "It looks like a bright star moving steadily across the sky.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  },
+  {
+   "text": "No blinking lights, unlike a plane.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It shines because its huge solar panels reflect sunlight.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It crosses the whole sky in just a few minutes.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "NASA's Spot the Station website tells you when it passes over you.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So tonight, if you see a star that moves, remember:",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

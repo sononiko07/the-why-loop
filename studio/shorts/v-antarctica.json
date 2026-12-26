@@ -1,0 +1,85 @@
+{
+ "id": "v-antarctica",
+ "date": "2027-01-03",
+ "slot": "19:00",
+ "title": "The coldest place on Earth hit *-89°C*",
+ "yt": "The coldest temperature ever measured on Earth 🥶 #science",
+ "desc": "The lowest air temperature ever recorded on Earth was -89.2 °C at Vostok Station, Antarctica, in 1983. Satellites have measured even colder surface spots. Source: World Meteorological Organization, NASA. Images: NASA. #science #antarctica #shorts",
+ "tags": [
+  "antarctica",
+  "coldest place",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The coldest temperature ever recorded on Earth is minus eighty-nine degrees Celsius.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   },
+   "big": "-89°C"
+  },
+  {
+   "text": "It was measured at Vostok Station in Antarctica, in nineteen eighty-three.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   },
+   "big": "1983"
+  },
+  {
+   "text": "Satellites have spotted surface pockets that get even colder, around minus ninety-four.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   },
+   "big": "-94°C"
+  },
+  {
+   "text": "At those temperatures, breathing the air could damage your lungs.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Antarctica holds about seventy percent of Earth's fresh water, frozen as ice.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   },
+   "big": "70%"
+  },
+  {
+   "text": "In places, the ice is more than four kilometres thick.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   },
+   "big": "4 km"
+  },
+  {
+   "text": "Yet it's officially a desert, because it gets so little snow.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Mars at night can be just as cold.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "So next time you complain about winter, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001267.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

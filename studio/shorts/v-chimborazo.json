@@ -1,0 +1,84 @@
+{
+ "id": "v-chimborazo",
+ "date": "2027-01-02",
+ "slot": "19:00",
+ "title": "Everest *isn't* the closest point to space",
+ "yt": "The summit closest to space isn't Everest ⛰️ #science",
+ "desc": "Because Earth bulges at the equator, the summit of Chimborazo in Ecuador is the point on Earth's surface farthest from the planet's centre - about 2 km farther out than Everest's. Source: NOAA. Images: NASA. #science #earth #shorts",
+ "tags": [
+  "everest",
+  "chimborazo",
+  "earth",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Mount Everest isn't the point on Earth closest to space.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Earth isn't a perfect ball. It bulges at the equator.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Because it spins, the middle gets pushed outward.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So mountains near the equator start from a higher base.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Chimborazo, in Ecuador, is shorter than Everest above sea level.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "6,263 m"
+  },
+  {
+   "text": "But its peak is about two kilometres farther from Earth's centre.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "+2 km"
+  },
+  {
+   "text": "That makes it the farthest point from the centre of the planet.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Everest is still the highest above sea level, though.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "8,849 m"
+  },
+  {
+   "text": "So next time someone says Everest is the top of the world, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

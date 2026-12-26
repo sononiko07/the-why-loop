@@ -1,0 +1,81 @@
+{
+ "id": "v-saturn-rings",
+ "date": "2027-01-01",
+ "slot": "16:00",
+ "title": "Saturn's rings are *paper thin*",
+ "yt": "Saturn's rings are wider than Earth but thin as a building 🪐 #space",
+ "desc": "Saturn's main rings stretch about 280,000 km across, but are typically only about 10 metres thick. They're made of countless chunks of ice and rock. Source: NASA. Images: NASA/JPL/Space Science Institute. #space #saturn #shorts",
+ "tags": [
+  "saturn rings",
+  "saturn",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Saturn's rings are wider than twenty Earths, but thinner than a building.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "They stretch about two hundred and eighty thousand kilometres across.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   },
+   "big": "280,000 km"
+  },
+  {
+   "text": "But the main rings are typically only about ten metres thick.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   },
+   "big": "~10 m"
+  },
+  {
+   "text": "If they were a sheet of paper, the paper would be far too thick.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "They're made of billions of chunks of ice and rock.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "Some as small as dust, some as big as houses.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "Scientists think the rings could be surprisingly young.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "And they're slowly raining down onto the planet.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "So next time you see a picture of Saturn, remember:",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  }
+ ]
+}

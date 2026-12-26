@@ -1,0 +1,83 @@
+{
+ "id": "v-neptune",
+ "date": "2026-12-30",
+ "slot": "10:00",
+ "title": "The *windiest* planet is the farthest one",
+ "yt": "Neptune has the fastest winds in the Solar System 💨 #space",
+ "desc": "Neptune's winds reach about 2,000 km/h - the fastest in the Solar System - even though it gets very little sunlight. Source: NASA. Images: NASA/JPL. #space #neptune #shorts",
+ "tags": [
+  "neptune",
+  "planets",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The windiest planet in the Solar System is the farthest one from the Sun.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "It's Neptune.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Its winds reach about two thousand kilometres per hour.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "2,000 km/h"
+  },
+  {
+   "text": "That's faster than the speed of sound on Earth.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "It's about thirty times farther from the Sun than we are.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "30x"
+  },
+  {
+   "text": "With so little sunlight, scientists still debate what powers those winds.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "That dark spot was a giant storm, seen by Voyager 2 in nineteen eighty-nine.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "One Neptune year lasts about one hundred and sixty-five Earth years.",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "165 yrs"
+  },
+  {
+   "text": "So next time you think it's windy outside, remember:",
+   "visual": {
+    "photo": "photos/PIA01492.jpg",
+    "credit": "NASA/JPL"
+   }
+  }
+ ]
+}

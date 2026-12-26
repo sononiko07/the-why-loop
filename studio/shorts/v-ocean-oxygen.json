@@ -1,0 +1,80 @@
+{
+ "id": "v-ocean-oxygen",
+ "date": "2027-01-01",
+ "slot": "19:00",
+ "title": "Half your oxygen comes from *the ocean*",
+ "yt": "At least half of Earth's oxygen comes from the ocean 🌊 #science",
+ "desc": "Tiny ocean plankton produce at least half of the oxygen on Earth through photosynthesis. Source: NOAA. Images: NASA. #science #ocean #shorts",
+ "tags": [
+  "ocean",
+  "oxygen",
+  "plankton",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "At least half of the oxygen you breathe comes from the ocean.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Not from forests. From tiny living things in the water.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "They're called phytoplankton, and most are too small to see.",
+   "visual": {
+    "illus": "molecules"
+   }
+  },
+  {
+   "text": "Like plants, they use sunlight to make energy.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "And they release oxygen as they do it.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "Scientists estimate they make between half and eighty percent of Earth's oxygen.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "50-80%"
+  },
+  {
+   "text": "Huge blooms of them can even be seen from space.",
+   "visual": {
+    "clip": "clips/earth_hurricane.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So every other breath you take started in the sea.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you take a deep breath, remember:",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

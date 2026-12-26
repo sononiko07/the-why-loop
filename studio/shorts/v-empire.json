@@ -1,0 +1,82 @@
+{
+ "id": "v-empire",
+ "date": "2026-12-28",
+ "slot": "19:00",
+ "title": "Lightning *does* strike twice",
+ "yt": "Lightning DOES strike the same place twice ⚡ #science",
+ "desc": "The Empire State Building is struck by lightning about 20 to 25 times a year. Tall, pointed objects get hit again and again. Source: U.S. National Weather Service. Images: NASA. #science #lightning #shorts",
+ "tags": [
+  "lightning",
+  "weather",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Lightning does strike the same place twice. Over and over.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The Empire State Building gets hit about twenty to twenty-five times a year.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   },
+   "big": "~23/yr"
+  },
+  {
+   "text": "Lightning looks for the easiest path to the ground.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Tall, pointed objects shorten that path.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So skyscrapers, towers and trees get hit again and again.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Buildings use lightning rods to carry the current safely into the ground.",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Seen from space, storms flash like this all the time.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Earth gets around forty-five lightning strikes every second.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "45/s"
+  },
+  {
+   "text": "So next time someone says it never strikes twice, remember:",
+   "visual": {
+    "photo": "photos/iss073e0080280.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

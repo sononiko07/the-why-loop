@@ -1,0 +1,82 @@
+{
+ "id": "v-earth-core",
+ "date": "2026-12-30",
+ "slot": "19:00",
+ "title": "Earth's core is as hot as *the Sun's surface*",
+ "yt": "Earth's core is as hot as the surface of the Sun 🔥 #science",
+ "desc": "Earth's inner core is thought to be around 5,200 °C - about as hot as the surface of the Sun. It's a solid ball of iron and nickel. Source: USGS, NASA. Images: NASA, NASA/SDO. #science #earth #shorts",
+ "tags": [
+  "earth core",
+  "geology",
+  "science facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The centre of the Earth is about as hot as the surface of the Sun.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Scientists estimate the inner core is around five thousand two hundred degrees Celsius.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "5,200°C"
+  },
+  {
+   "text": "The Sun's surface is about five thousand five hundred.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "5,500°C"
+  },
+  {
+   "text": "But the inner core isn't liquid. It's a solid ball of iron and nickel.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The pressure down there is so enormous that the metal can't melt.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Around it, a layer of liquid metal churns and flows.",
+   "visual": {
+    "clip": "clips/earth_globe.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "That flowing metal creates Earth's magnetic field.",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Which protects us from the solar wind, and makes auroras.",
+   "visual": {
+    "photo": "photos/iss072e159172.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you stand on solid ground, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

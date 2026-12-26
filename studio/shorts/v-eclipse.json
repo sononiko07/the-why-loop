@@ -1,0 +1,83 @@
+{
+ "id": "v-eclipse",
+ "date": "2026-12-29",
+ "slot": "19:00",
+ "title": "Eclipses are a *cosmic coincidence*",
+ "yt": "Solar eclipses only work because of a cosmic coincidence 🌑 #space",
+ "desc": "The Sun is about 400 times wider than the Moon and also about 400 times farther away, so they look the same size in our sky. Source: NASA. Images: NASA/Carla Thomas. #space #eclipse #shorts",
+ "tags": [
+  "solar eclipse",
+  "moon",
+  "sun",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Total solar eclipses only happen because of a cosmic coincidence.",
+   "visual": {
+    "photo": "photos/AFRC2017-0233-009.jpg",
+    "credit": "NASA/Carla Thomas"
+   }
+  },
+  {
+   "text": "The Sun is about four hundred times wider than the Moon.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "400x"
+  },
+  {
+   "text": "But it's also about four hundred times farther away.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   },
+   "big": "400x"
+  },
+  {
+   "text": "So in our sky, they look almost exactly the same size.",
+   "visual": {
+    "photo": "photos/AFRC2017-0233-009.jpg",
+    "credit": "NASA/Carla Thomas"
+   }
+  },
+  {
+   "text": "That's why the Moon can cover the Sun perfectly.",
+   "visual": {
+    "photo": "photos/AFRC2017-0233-009.jpg",
+    "credit": "NASA/Carla Thomas"
+   }
+  },
+  {
+   "text": "And reveal the glowing corona around it.",
+   "visual": {
+    "clip": "clips/sun_loops.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "No other planet in the Solar System gets eclipses quite like ours.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And the Moon is drifting away, so in the far future they'll stop.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "So next time you see an eclipse, remember:",
+   "visual": {
+    "photo": "photos/AFRC2017-0233-009.jpg",
+    "credit": "NASA/Carla Thomas"
+   }
+  }
+ ]
+}

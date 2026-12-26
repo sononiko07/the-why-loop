@@ -1,0 +1,78 @@
+{
+ "id": "v-tears",
+ "date": "2026-12-27",
+ "slot": "19:00",
+ "title": "In space, your tears *can't fall*",
+ "yt": "In space, your tears can't fall 😢 #space",
+ "desc": "Without gravity, tears don't run down your face in space. They build up into a ball of water that clings to your eye. Source: NASA, Canadian Space Agency. Images: NASA. #space #astronaut #shorts",
+ "tags": [
+  "astronauts",
+  "iss",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "If you cry in space, your tears can't fall.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "On Earth, gravity pulls tears down your cheeks.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "On the space station, everything floats.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So the water just stays on your eye and builds up.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It forms a wobbly ball of liquid that clings there.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "Astronaut Chris Hadfield tested it, and said it actually stings.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "To get rid of it, you have to wipe it off with a towel.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Surface tension holds water together, so it doesn't drift away.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "So if you ever get emotional in orbit, remember:",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

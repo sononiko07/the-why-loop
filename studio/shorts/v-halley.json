@@ -1,0 +1,82 @@
+{
+ "id": "v-halley",
+ "date": "2027-01-02",
+ "slot": "10:00",
+ "title": "This comet comes back every *76 years*",
+ "yt": "Halley's Comet only comes back every 76 years ☄️ #space",
+ "desc": "Halley's Comet returns about every 76 years. It last passed in 1986 and will be back in 2061. Source: NASA. Images: NASA/ESA/Giotto Project. #space #comet #shorts",
+ "tags": [
+  "halley's comet",
+  "comets",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This comet only comes back every seventy-six years.",
+   "visual": {
+    "photo": "photos/PIA17485.jpg",
+    "credit": "NASA/ESA/Giotto"
+   },
+   "big": "76 yrs"
+  },
+  {
+   "text": "It's Halley's Comet.",
+   "visual": {
+    "photo": "photos/PIA17485.jpg",
+    "credit": "NASA/ESA/Giotto"
+   }
+  },
+  {
+   "text": "Its last visit was in nineteen eighty-six.",
+   "visual": {
+    "photo": "photos/PIA17485.jpg",
+    "credit": "NASA/ESA/Giotto"
+   },
+   "big": "1986"
+  },
+  {
+   "text": "The next one is in twenty sixty-one.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   },
+   "big": "2061"
+  },
+  {
+   "text": "A comet is a dirty snowball of ice, dust and rock.",
+   "visual": {
+    "illus": "h2o"
+   }
+  },
+  {
+   "text": "As it nears the Sun, the ice turns to gas and forms a glowing tail.",
+   "visual": {
+    "clip": "clips/sun_flare.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "People have recorded Halley's visits for more than two thousand years.",
+   "visual": {
+    "photo": "photos/PIA17485.jpg",
+    "credit": "NASA/ESA/Giotto"
+   }
+  },
+  {
+   "text": "Most people only get one chance to see it in their lifetime.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  },
+  {
+   "text": "So mark your calendar for twenty sixty-one, and remember:",
+   "visual": {
+    "photo": "photos/PIA17485.jpg",
+    "credit": "NASA/ESA/Giotto"
+   }
+  }
+ ]
+}

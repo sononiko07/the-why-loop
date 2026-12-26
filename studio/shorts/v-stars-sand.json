@@ -1,0 +1,80 @@
+{
+ "id": "v-stars-sand",
+ "date": "2027-01-03",
+ "slot": "10:00",
+ "title": "More stars than *grains of sand* on Earth",
+ "yt": "There are more stars than grains of sand on every beach ✨ #space",
+ "desc": "Astronomers estimate there are more stars in the observable universe than grains of sand on all of Earth's beaches. Source: NASA, ESA. Images: NASA/ESA/Hubble. #space #stars #shorts",
+ "tags": [
+  "stars",
+  "universe",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "There may be more stars in the universe than grains of sand on every beach on Earth.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "This Hubble photo shows a tiny patch of sky.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "About the size of a grain of sand held at arm's length.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Almost every dot in it is an entire galaxy.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001061.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Each galaxy holds billions of stars.",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Astronomers estimate there are trillions of galaxies out there.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "That's far more stars than sand grains on all our beaches and deserts, by many estimates.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And we can only see part of the universe.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "So next time you're at the beach, remember:",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  }
+ ]
+}

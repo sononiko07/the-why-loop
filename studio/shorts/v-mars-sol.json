@@ -1,0 +1,82 @@
+{
+ "id": "v-mars-sol",
+ "date": "2027-01-04",
+ "slot": "16:00",
+ "title": "A day on Mars is *40 minutes* longer",
+ "yt": "A day on Mars is about 40 minutes longer than ours 🔴 #space",
+ "desc": "A Martian day, called a sol, lasts about 24 hours and 40 minutes. Mission teams working on Mars time shift their schedules a little later every day. Source: NASA. Images: NASA/JPL-Caltech/MSSS. #space #mars #shorts",
+ "tags": [
+  "mars",
+  "sol",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "A day on Mars is about forty minutes longer than a day on Earth.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   },
+   "big": "+40 min"
+  },
+  {
+   "text": "Scientists call a Martian day a sol.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "It lasts about twenty-four hours and forty minutes.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   },
+   "big": "24h 40m"
+  },
+  {
+   "text": "When a new rover lands, its team often lives on Mars time.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "So every day, their alarm goes off about forty minutes later.",
+   "visual": {
+    "illus": "clocks"
+   }
+  },
+  {
+   "text": "After a few weeks, they're working in the middle of the night.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "But a year on Mars is almost twice as long as ours: about six hundred and eighty-seven Earth days.",
+   "visual": {
+    "photo": "photos/PIA02000.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "687 days"
+  },
+  {
+   "text": "Mars has seasons too, because it's tilted like Earth.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "So if you ever wish your day had more time, remember:",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  }
+ ]
+}

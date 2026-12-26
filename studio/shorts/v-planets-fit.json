@@ -1,0 +1,84 @@
+{
+ "id": "v-planets-fit",
+ "date": "2027-01-04",
+ "slot": "19:00",
+ "title": "All the planets fit *between Earth and Moon*",
+ "yt": "Every planet could fit between Earth and the Moon 🤯 #space",
+ "desc": "When the Moon is near its farthest point, about 405,000 km away, all the other planets of the Solar System could line up in the gap - their widths add up to about 380,000 km. Source: NASA. Images: NASA. #space #planets #shorts",
+ "tags": [
+  "planets",
+  "moon",
+  "solar system",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "When the Moon is at its farthest, all the other planets could fit between it and Earth.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "At its farthest, the Moon is about four hundred and five thousand kilometres away.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   },
+   "big": "405,000 km"
+  },
+  {
+   "text": "Line up Jupiter, Saturn, Uranus, Neptune, Mars, Venus and Mercury side by side.",
+   "visual": {
+    "photo": "photos/PIA21376.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   }
+  },
+  {
+   "text": "Jupiter alone is about a hundred and forty thousand kilometres wide.",
+   "visual": {
+    "photo": "photos/PIA21772.jpg",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+   },
+   "big": "140,000 km"
+  },
+  {
+   "text": "Saturn adds about a hundred and twenty thousand more.",
+   "visual": {
+    "photo": "photos/PIA06193.jpg",
+    "credit": "NASA/JPL/Space Science Institute"
+   }
+  },
+  {
+   "text": "Together, they add up to about three hundred and eighty thousand kilometres.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   },
+   "big": "380,000 km"
+  },
+  {
+   "text": "At the Moon's average distance it's a squeeze, but near its farthest point they fit.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "Space is mostly empty, even close to home.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you look at the Moon, remember:",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  }
+ ]
+}

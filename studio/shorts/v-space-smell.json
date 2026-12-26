@@ -1,0 +1,79 @@
+{
+ "id": "v-space-smell",
+ "date": "2026-12-30",
+ "slot": "16:00",
+ "title": "Space smells like *seared steak*",
+ "yt": "Astronauts say space smells like seared steak 🥩 #space",
+ "desc": "After spacewalks, astronauts often describe a smell on their suits like seared steak, hot metal or welding fumes. Source: NASA. Images: NASA. #space #astronaut #shorts",
+ "tags": [
+  "astronauts",
+  "spacewalk",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Astronauts say space smells like seared steak.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "You can't smell space directly. Your helmet stays sealed.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "But after a spacewalk, the suits come back inside.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "And when the airlock opens, there's a strange smell.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Astronauts describe it as hot metal, welding fumes, or seared steak.",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "One idea is that atoms of oxygen stick to the suit outside.",
+   "visual": {
+    "illus": "atom"
+   }
+  },
+  {
+   "text": "Then react with the air inside the station.",
+   "visual": {
+    "clip": "clips/iss_astronaut.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "NASA even asked a chemist to recreate the smell for training.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you're grilling a steak, remember:",
+   "visual": {
+    "clip": "clips/iss_worker.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

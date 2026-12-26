@@ -23,7 +23,7 @@ const Full: React.FC<{ v: Visual; frames: number; idx: number }> = ({ v, frames,
   if (v.clip)
     inner = (
       <div style={{ position: "absolute", top: 0, left: -420, width: 1920, height: 1920 }}>
-        <Video src={staticFile(v.clip)} muted loop style={{ width: 1920, height: 1920, objectFit: "cover" }} />
+        <Video src={staticFile(v.clip)} muted loop trimBefore={10} style={{ width: 1920, height: 1920, objectFit: "cover" }} />
       </div>
     );
   else if (v.photo) inner = <Img src={staticFile(v.photo)} style={style} />;

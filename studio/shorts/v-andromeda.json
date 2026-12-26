@@ -1,0 +1,81 @@
+{
+ "id": "v-andromeda",
+ "date": "2026-12-31",
+ "slot": "10:00",
+ "title": "This light is *2.5 million years* old",
+ "yt": "You can see 2.5 million years into the past 🌌 #space",
+ "desc": "The Andromeda galaxy is about 2.5 million light-years away. The light you see from it tonight left before modern humans existed. Source: NASA. Images: NASA/JPL-Caltech. #space #andromeda #shorts",
+ "tags": [
+  "andromeda galaxy",
+  "galaxies",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The light from this galaxy left before humans existed.",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It's Andromeda, our nearest big galactic neighbour.",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It's about two and a half million light-years away.",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "2.5M ly"
+  },
+  {
+   "text": "So the light reaching your eyes tonight set off two and a half million years ago.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Modern humans have only been around for a few hundred thousand.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "On a dark night, you can see it with your bare eyes, as a faint smudge.",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  },
+  {
+   "text": "It's the most distant thing most people can see without a telescope.",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It holds hundreds of billions of stars, maybe a trillion.",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "So next time you look up at the stars, remember:",
+   "visual": {
+    "photo": "photos/PIA04921.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "v-moon-smell",
+ "date": "2026-12-28",
+ "slot": "16:00",
+ "title": "The Moon smells like *gunpowder*",
+ "yt": "Apollo astronauts said the Moon smells like gunpowder 🌕 #space",
+ "desc": "Apollo astronauts said lunar dust tracked into their spacecraft smelled like spent gunpowder. Source: NASA. Images: NASA. #space #moon #shorts",
+ "tags": [
+  "moon",
+  "apollo",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "Astronauts who walked on the Moon said it smells like gunpowder.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Nobody can smell the Moon directly. There's no air there.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "But moon dust stuck to their suits and came back inside the lander.",
+   "visual": {
+    "photo": "photos/KSC-AS-11-40-5902.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "When they took their helmets off, they noticed the smell.",
+   "visual": {
+    "photo": "photos/6901250.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Several Apollo crews described it the same way: like spent gunpowder.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Moon dust is sharp and jagged, because there's no wind or water to smooth it.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "Back on Earth, the samples lost the smell.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Scientists still aren't completely sure why.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "So if you ever get to sniff a spacesuit, remember:",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

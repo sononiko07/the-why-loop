@@ -1,0 +1,83 @@
+{
+ "id": "v-valles",
+ "date": "2026-12-31",
+ "slot": "16:00",
+ "title": "This canyon would *cross America*",
+ "yt": "Mars has a canyon as long as the USA is wide 🏜️ #space",
+ "desc": "Valles Marineris on Mars is about 4,000 km long and up to 7 km deep - long enough to stretch across the United States. Source: NASA. Images: NASA/JPL/USGS. #space #mars #shorts",
+ "tags": [
+  "valles marineris",
+  "mars",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This canyon on Mars would stretch across the entire United States.",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "It's called Valles Marineris.",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "It's about four thousand kilometres long.",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   },
+   "big": "4,000 km"
+  },
+  {
+   "text": "And in places, about seven kilometres deep.",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   },
+   "big": "7 km"
+  },
+  {
+   "text": "The Grand Canyon is about one point eight.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "1.8 km"
+  },
+  {
+   "text": "It wasn't carved by a river. Scientists think the crust cracked open as the planet changed.",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "Then landslides and erosion widened it.",
+   "visual": {
+    "photo": "photos/PIA19808.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS"
+   }
+  },
+  {
+   "text": "It's one of the biggest canyons in the Solar System.",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "So next time you see the Grand Canyon, remember:",
+   "visual": {
+    "photo": "photos/PIA00422.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  }
+ ]
+}

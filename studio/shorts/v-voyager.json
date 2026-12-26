@@ -1,0 +1,83 @@
+{
+ "id": "v-voyager",
+ "date": "2027-01-01",
+ "slot": "10:00",
+ "title": "This probe has been flying for *49 years*",
+ "yt": "Voyager 1 has been flying since 1977 🚀 #space",
+ "desc": "Launched in 1977, Voyager 1 is the most distant human-made object, more than 24 billion km away. Its signals take almost a day to reach Earth. Source: NASA/JPL. Images: NASA. #space #voyager #shorts",
+ "tags": [
+  "voyager 1",
+  "nasa",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "A probe launched in nineteen seventy-seven is still flying away from us.",
+   "visual": {
+    "clip": "clips/launch_liftoff.mp4",
+    "credit": "NASA"
+   },
+   "big": "1977"
+  },
+  {
+   "text": "It's Voyager 1, the most distant human-made object.",
+   "visual": {
+    "clip": "clips/launch_ascent.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "It's now more than twenty-four billion kilometres from Earth.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   },
+   "big": "24 bn km"
+  },
+  {
+   "text": "Its radio signals take almost a full day to reach us.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "~23 h"
+  },
+  {
+   "text": "Its transmitter is about as powerful as a fridge light bulb.",
+   "visual": {
+    "clip": "clips/iss_earth.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "In twenty twelve, it became the first spacecraft to enter interstellar space.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "On its way out, it took this famous photo of Earth.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It also carries a golden record with sounds and music from Earth.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "So the next time you think something's far away, remember:",
+   "visual": {
+    "clip": "clips/launch_liftoff.mp4",
+    "credit": "NASA"
+   }
+  }
+ ]
+}

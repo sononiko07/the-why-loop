@@ -1,0 +1,83 @@
+{
+ "id": "v-pale-dot",
+ "date": "2026-12-27",
+ "slot": "16:00",
+ "title": "That dot is *every human* who ever lived",
+ "yt": "That tiny dot is everyone who has ever lived 🌍 #space",
+ "desc": "In 1990 Voyager 1 turned its camera back from about 6 billion km away and photographed Earth as a tiny pale blue dot. Source: NASA. Images: NASA/JPL-Caltech. #space #voyager #shorts",
+ "tags": [
+  "pale blue dot",
+  "voyager",
+  "earth",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "That tiny dot is every human who has ever lived.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It's Earth, photographed by the Voyager 1 probe in nineteen ninety.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "1990"
+  },
+  {
+   "text": "From about six billion kilometres away.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "6 bn km"
+  },
+  {
+   "text": "Earth takes up less than a single pixel.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "The light streaks are sunlight scattering inside the camera.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Every city, every ocean, every person, all on that speck.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "Carl Sagan called it the pale blue dot.",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "At that distance, its radio signals took about five and a half hours to reach us.",
+   "visual": {
+    "clip": "clips/launch_ascent.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time Earth feels huge, remember:",
+   "visual": {
+    "photo": "photos/paledot_v.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  }
+ ]
+}

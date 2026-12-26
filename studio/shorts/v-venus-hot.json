@@ -1,0 +1,82 @@
+{
+ "id": "v-venus-hot",
+ "date": "2026-12-27",
+ "slot": "10:00",
+ "title": "The hottest planet *isn't* the closest",
+ "yt": "The hottest planet isn't the closest to the Sun 🔥 #space",
+ "desc": "Venus is about 465 °C at the surface - hotter than Mercury, even though Mercury is closer to the Sun. Its thick carbon dioxide atmosphere traps the heat. Source: NASA. Images: NASA/JPL. #space #venus #shorts",
+ "tags": [
+  "venus",
+  "planets",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "The hottest planet in the Solar System isn't the closest to the Sun.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "It's Venus, the second planet out.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Its surface is about four hundred and sixty-five degrees Celsius.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   },
+   "big": "465°C"
+  },
+  {
+   "text": "Hot enough to melt lead.",
+   "visual": {
+    "clip": "clips/sun_surface.mp4",
+    "credit": "NASA/SDO"
+   }
+  },
+  {
+   "text": "Mercury is closer to the Sun, but its daytime peaks around four hundred and thirty.",
+   "visual": {
+    "photo": "photos/PIA15160.jpg",
+    "credit": "NASA/JHUAPL/Carnegie"
+   },
+   "big": "430°C"
+  },
+  {
+   "text": "The difference is the air.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Venus is wrapped in thick carbon dioxide that traps heat like a greenhouse.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "Day or night, at the poles or the equator, it stays roughly that hot.",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  },
+  {
+   "text": "So when someone says the closest planet must be the hottest, remember:",
+   "visual": {
+    "photo": "photos/PIA00271.jpg",
+    "credit": "NASA/JPL"
+   }
+  }
+ ]
+}

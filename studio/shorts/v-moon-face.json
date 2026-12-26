@@ -1,0 +1,81 @@
+{
+ "id": "v-moon-face",
+ "date": "2027-01-02",
+ "slot": "16:00",
+ "title": "You've never seen *the other side* of the Moon",
+ "yt": "You've never seen the other side of the Moon 🌗 #space",
+ "desc": "The Moon spins exactly once for every orbit around Earth, so it always shows us the same face. This is called tidal locking. Source: NASA. Images: NASA/JPL/USGS. #space #moon #shorts",
+ "tags": [
+  "moon",
+  "tidal locking",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "From Earth, you've never seen the other side of the Moon.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "It always shows us the same face.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "That's because it spins exactly once for every trip around Earth.",
+   "visual": {
+    "illus": "orbits"
+   }
+  },
+  {
+   "text": "About twenty-seven days for both.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   },
+   "big": "27 days"
+  },
+  {
+   "text": "Earth's gravity slowed its spin until the two matched. It's called tidal locking.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "The far side isn't dark. It gets just as much sunlight as the near side.",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  },
+  {
+   "text": "Humans first saw it in nineteen fifty-nine, in photos from a Soviet probe.",
+   "visual": {
+    "photo": "photos/as11-40-5874.jpg",
+    "credit": "NASA"
+   },
+   "big": "1959"
+  },
+  {
+   "text": "Only a few dozen astronauts have seen it with their own eyes.",
+   "visual": {
+    "photo": "photos/KSC-AS-11-40-5902.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you look at the Moon, remember:",
+   "visual": {
+    "photo": "photos/PIA00405.jpg",
+    "credit": "NASA/JPL/USGS"
+   }
+  }
+ ]
+}

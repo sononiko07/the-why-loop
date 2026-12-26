@@ -1,0 +1,84 @@
+{
+ "id": "v-uranus",
+ "date": "2026-12-29",
+ "slot": "10:00",
+ "title": "This planet *rolls* around the Sun",
+ "yt": "Uranus rolls around the Sun on its side 🌀 #space",
+ "desc": "Uranus is tilted about 98 degrees, so it orbits the Sun on its side. Each pole gets about 42 years of sunlight, then 42 years of darkness. Source: NASA. Images: NASA/JPL-Caltech. #space #uranus #shorts",
+ "tags": [
+  "uranus",
+  "planets",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "This planet rolls around the Sun on its side.",
+   "visual": {
+    "photo": "photos/PIA18182.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It's Uranus, and it's tilted about ninety-eight degrees.",
+   "visual": {
+    "photo": "photos/PIA18182.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "98°"
+  },
+  {
+   "text": "Earth is only tilted about twenty-three.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   },
+   "big": "23°"
+  },
+  {
+   "text": "Scientists think something huge crashed into it long ago and knocked it over.",
+   "visual": {
+    "photo": "photos/PIA18182.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "One Uranus year lasts eighty-four Earth years.",
+   "visual": {
+    "photo": "photos/PIA18182.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "84 yrs"
+  },
+  {
+   "text": "Because of the tilt, each pole gets about forty-two years of sunlight.",
+   "visual": {
+    "clip": "clips/sun_full.mp4",
+    "credit": "NASA/SDO"
+   },
+   "big": "42 yrs"
+  },
+  {
+   "text": "Then forty-two years of darkness.",
+   "visual": {
+    "photo": "photos/PIA18182.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Only one spacecraft has ever visited it: Voyager 2, in nineteen eighty-six.",
+   "visual": {
+    "clip": "clips/launch_ascent.mp4",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So next time you think winter is long, remember:",
+   "visual": {
+    "photo": "photos/PIA18182.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  }
+ ]
+}

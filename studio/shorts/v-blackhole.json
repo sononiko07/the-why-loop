@@ -1,0 +1,83 @@
+{
+ "id": "v-blackhole",
+ "date": "2026-12-29",
+ "slot": "16:00",
+ "title": "There's a *monster* at the centre of our galaxy",
+ "yt": "There's a black hole 4 million times heavier than the Sun in our galaxy 🕳️ #space",
+ "desc": "At the centre of the Milky Way is Sagittarius A*, a black hole about 4 million times the mass of the Sun, roughly 27,000 light-years from Earth. Source: NASA. Images: NASA/JPL-Caltech (illustration). #space #blackhole #shorts",
+ "tags": [
+  "black hole",
+  "sagittarius a",
+  "milky way",
+  "space facts",
+  "shorts",
+  "the why loop"
+ ],
+ "lines": [
+  {
+   "text": "At the centre of our galaxy, there's a black hole four million times heavier than the Sun.",
+   "visual": {
+    "photo": "photos/PIA16695.jpg",
+    "credit": "NASA/JPL-Caltech"
+   },
+   "big": "4M Suns"
+  },
+  {
+   "text": "It's called Sagittarius A star.",
+   "visual": {
+    "photo": "photos/PIA16695.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "It sits about twenty-seven thousand light-years away.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   },
+   "big": "27,000 ly"
+  },
+  {
+   "text": "Astronomers found it by watching stars whip around something invisible.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001651.jpg",
+    "credit": "NASA/ESA/Hubble"
+   }
+  },
+  {
+   "text": "Some of those stars orbit it at thousands of kilometres per second.",
+   "visual": {
+    "photo": "photos/PIA16695.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Nothing that falls past its edge, not even light, can escape.",
+   "visual": {
+    "photo": "photos/PIA16695.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "In twenty twenty-two, astronomers released the first image of its shadow.",
+   "visual": {
+    "photo": "photos/PIA16695.jpg",
+    "credit": "NASA/JPL-Caltech"
+   }
+  },
+  {
+   "text": "Don't worry: it's far too far away to swallow us.",
+   "visual": {
+    "photo": "photos/GSFC_20171208_Archive_e001386.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "text": "So when you look at the Milky Way, remember:",
+   "visual": {
+    "photo": "photos/NHQ202108110003.jpg",
+    "credit": "NASA/Bill Ingalls"
+   }
+  }
+ ]
+}
